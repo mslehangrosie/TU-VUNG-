@@ -1,0 +1,2302 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài Kiểm Tra Ngữ Pháp Cuối Tháng 11 - Ms Lê Hằng English</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary-purple: #8854C0;
+    --primary-yellow: #FDCB6E;
+    --primary-teal: #00C9A7;
+    --correct-green: #00D26A;
+    --correct-shadow: #009e50;
+    --wrong-red: #FF4757;
+    --wrong-shadow: #c92a38;
+    --btn-bg: #F0F9FF;
+    --btn-border: #BAE6FD;
+    --btn-shadow: #7DD3FC;
+    --text-dark: #1E293B;
+    --card-bg: rgba(255, 255, 255, 0.96);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Nunito', 'Quicksand', sans-serif;
+    color: var(--text-dark);
+    min-height: 100vh;
+    background: linear-gradient(135deg, #8854C0 0%, #FDCB6E 50%, #00C9A7 100%);
+    background-size: 300% 300%;
+    animation: gradientFlow 16s ease infinite;
+    position: relative;
+    overflow-x: hidden;
+    padding: 20px 15px 60px;
+  }
+
+  @keyframes gradientFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  /* Animated SVG Pattern Layer */
+  .bg-pattern {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.32;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg width='240' height='240' viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff'%3E%3C!-- Star --%3E%3Cpath d='M40 15l5.5 11.2 12.3 1.8-8.9 8.7 2.1 12.3L40 43.2l-11 5.8 2.1-12.3-8.9-8.7 12.3-1.8z'/%3E%3C!-- Cloud --%3E%3Cpath d='M165 45c-6.6 0-12 4.8-13 11.1-4.6 1.2-8 5.4-8 10.4 0 5.9 4.8 10.7 10.7 10.7h28.6c5.1 0 9.2-4.1 9.2-9.2 0-4.7-3.5-8.6-8.1-9.1-1.6-7.9-8.6-13.9-19.4-13.9z'/%3E%3C!-- Flower --%3E%3Ccircle cx='50' cy='150' r='6'/%3E%3Ccircle cx='50' cy='137' r='7'/%3E%3Ccircle cx='62' cy='145' r='7'/%3E%3Ccircle cx='58' cy='160' r='7'/%3E%3Ccircle cx='42' cy='160' r='7'/%3E%3Ccircle cx='38' cy='145' r='7'/%3E%3C!-- Cat face --%3E%3Cpath d='M170 145l-6-12-7 8c-3.5-1.2-7.5-1.2-11 0l-7-8-6 12c-3 4.5-4 10.5-1.5 16 3.5 7.5 12.5 11 21 11s17.5-3.5 21-11c2.5-5.5 1.5-11.5-1.5-16zm-26 9a2.5 2.5 0 110-5 2.5 2.5 0 010 5zm17 0a2.5 2.5 0 110-5 2.5 2.5 0 010 5z'/%3E%3C!-- Apple/Fruit --%3E%3Cpath d='M110 85c-6 0-11 4.5-11 11 0 8 6 15 11 15s11-7 11-15c0-6.5-5-11-11-11zm0-6c2 0 4-2 4-4-2 0-4 2-4 4z'/%3E%3C/g%3E%3C/svg%3E");
+    animation: floatPattern 35s linear infinite;
+  }
+
+  @keyframes floatPattern {
+    0% { background-position: 0 0; }
+    100% { background-position: 240px 240px; }
+  }
+
+  .container {
+    max-width: 920px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Header Card */
+  .header-card {
+    background: var(--card-bg);
+    border-radius: 24px;
+    padding: 24px 28px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15), 0 6px 0 rgba(136, 84, 192, 0.35);
+    margin-bottom: 24px;
+    border: 3px solid #FFF;
+  }
+
+  .teacher-tag {
+    font-size: 0.92rem;
+    font-weight: 800;
+    color: #8854C0;
+    background: #F3E8FF;
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+  }
+
+  .promo-heading {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #0F766E;
+    background: linear-gradient(90deg, #CCFBF1, #FEF3C7);
+    padding: 8px 16px;
+    border-radius: 14px;
+    border: 1.5px dashed #14B8A6;
+    margin-bottom: 16px;
+    line-height: 1.4;
+  }
+
+  .main-title-box {
+    text-align: center;
+    padding: 12px 0;
+    border-top: 2px dashed #E2E8F0;
+    border-bottom: 2px dashed #E2E8F0;
+    margin-bottom: 16px;
+  }
+
+  .brand-name {
+    font-size: 1.05rem;
+    font-weight: 900;
+    color: #F59E0B;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .test-title {
+    font-size: 1.65rem;
+    font-weight: 900;
+    color: #6D28D9;
+    margin: 4px 0;
+  }
+
+  .test-meta {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #475569;
+  }
+
+  .student-info-bar {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.2fr 1fr;
+    gap: 10px;
+    background: #F8FAFC;
+    padding: 12px 16px;
+    border-radius: 16px;
+    border: 2px solid #E2E8F0;
+    margin-bottom: 16px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    align-items: center;
+  }
+
+  .student-info-bar input {
+    width: 100%;
+    border: 1.5px solid #CBD5E1;
+    border-radius: 8px;
+    padding: 5px 8px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-top: 3px;
+  }
+
+  .live-score-pill {
+    background: #8854C0;
+    color: #FFF;
+    padding: 8px 12px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 900;
+    font-size: 1rem;
+    box-shadow: 0 3px 0 #5B21B6;
+  }
+
+  .instructions-text {
+    font-size: 0.98rem;
+    line-height: 1.55;
+    color: #334155;
+    background: #F1F5F9;
+    padding: 12px 16px;
+    border-radius: 14px;
+    margin-bottom: 16px;
+    font-weight: 600;
+  }
+
+  /* Important Reminder Box */
+  .warning-box {
+    background: linear-gradient(135deg, #FFFBEB 0%, #FEF3C7 100%);
+    border: 3px dashed #F59E0B;
+    border-radius: 18px;
+    padding: 16px 20px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(245, 158, 11, 0.18);
+  }
+
+  .warning-title {
+    font-size: 1.1rem;
+    font-weight: 900;
+    color: #DC2626;
+    margin-bottom: 8px;
+  }
+
+  .warning-box p {
+    font-size: 0.96rem;
+    font-weight: 700;
+    color: #78350F;
+    line-height: 1.5;
+    margin-bottom: 4px;
+  }
+
+  .warning-highlight {
+    display: inline-block;
+    margin-top: 6px;
+    background: #DC2626;
+    color: #FFF;
+    padding: 4px 16px;
+    border-radius: 999px;
+    font-weight: 900;
+    font-size: 0.95rem;
+  }
+
+  /* Section Banner */
+  .section-banner {
+    background: linear-gradient(90deg, #6D28D9, #9333EA);
+    color: #FFF;
+    padding: 14px 22px;
+    border-radius: 18px;
+    margin: 28px 0 18px;
+    font-size: 1.12rem;
+    font-weight: 900;
+    box-shadow: 0 5px 0 #4C1D95, 0 8px 20px rgba(0,0,0,0.15);
+    border: 2px solid rgba(255,255,255,0.4);
+  }
+
+  /* Question Card */
+  .question-card {
+    background: var(--card-bg);
+    border-radius: 22px;
+    padding: 22px 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12), 0 5px 0 rgba(0, 0, 0, 0.08);
+    border: 3px solid #FFF;
+    transition: transform 0.2s ease;
+  }
+
+  .question-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  .q-badge {
+    background: linear-gradient(135deg, #FF9F43, #FF6B6B);
+    color: #FFF;
+    font-weight: 900;
+    font-size: 0.95rem;
+    padding: 5px 14px;
+    border-radius: 999px;
+    box-shadow: 0 3px 0 #EE5253;
+  }
+
+  .question-text {
+    font-size: 1.12rem;
+    font-weight: 800;
+    color: #1E293B;
+    line-height: 1.6;
+    margin-bottom: 14px;
+  }
+
+  /* Horizontal Option Strip */
+  .options-preview-strip {
+    background: linear-gradient(90deg, #6366F1, #8B5CF6);
+    color: #FFF;
+    padding: 10px 16px;
+    border-radius: 14px;
+    font-weight: 800;
+    font-size: 0.98rem;
+    margin-bottom: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    box-shadow: inset 0 -2px 0 rgba(0,0,0,0.15);
+  }
+
+  .strip-divider {
+    color: #FFFFFF;
+    font-weight: 900;
+    opacity: 0.9;
+  }
+
+  /* 2x2 Grid 3D Buttons */
+  .options-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .option-btn {
+    background: var(--btn-bg);
+    border: 2px solid var(--btn-border);
+    border-radius: 18px;
+    padding: 14px 18px;
+    font-family: inherit;
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: #0F172A;
+    cursor: pointer;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 5px 0 var(--btn-shadow);
+    transition: transform 0.15s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.2s, box-shadow 0.2s;
+    user-select: none;
+  }
+
+  .option-btn:hover:not(:disabled) {
+    transform: scale(1.03) translateY(-2px);
+    background: #E0F2FE;
+  }
+
+  .option-btn:active:not(:disabled) {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 var(--btn-shadow);
+  }
+
+  .option-btn:disabled {
+    cursor: default;
+  }
+
+  .opt-letter {
+    background: #FFF;
+    color: #0284C7;
+    width: 30px;
+    height: 30px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+    border: 1.5px solid #BAE6FD;
+  }
+
+  .option-btn.correct {
+    background: var(--correct-green) !important;
+    border-color: #00B85C !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 5px 0 var(--correct-shadow) !important;
+  }
+
+  .option-btn.correct .opt-letter {
+    background: #FFFFFF;
+    color: var(--correct-green);
+    border-color: #FFFFFF;
+  }
+
+  .option-btn.wrong {
+    background: var(--wrong-red) !important;
+    border-color: #E03140 !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 5px 0 var(--wrong-shadow) !important;
+    animation: shakeBtn 0.45s ease;
+  }
+
+  .option-btn.wrong .opt-letter {
+    background: #FFFFFF;
+    color: var(--wrong-red);
+    border-color: #FFFFFF;
+  }
+
+  @keyframes shakeBtn {
+    0%, 100% { transform: translateX(0); }
+    20% { transform: translateX(-8px) rotate(-1deg); }
+    40% { transform: translateX(8px) rotate(1deg); }
+    60% { transform: translateX(-6px); }
+    80% { transform: translateX(6px); }
+  }
+
+  /* Detailed Explanation Box */
+  .explanation-box {
+    display: none;
+    margin-top: 18px;
+    background: #FFFFFF;
+    border-radius: 16px;
+    border: 2px solid #FDE68A;
+    border-left: 8px solid #F59E0B;
+    padding: 16px 20px;
+    box-shadow: 0 6px 18px rgba(245, 158, 11, 0.14);
+    animation: slideDown 0.3s ease-out;
+  }
+
+  @keyframes slideDown {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .exp-banner {
+    background: #FEF9C3;
+    border: 2px dashed #F59E0B;
+    border-radius: 12px;
+    padding: 8px 14px;
+    font-weight: 800;
+    font-size: 0.93rem;
+    color: #92400E;
+    margin-bottom: 12px;
+  }
+
+  .exp-section-title {
+    font-weight: 900;
+    font-size: 1rem;
+    color: #1E293B;
+    margin: 10px 0 6px;
+  }
+
+  .exp-list {
+    list-style: none;
+    padding-left: 4px;
+    margin-bottom: 10px;
+  }
+
+  .exp-list li {
+    margin-bottom: 6px;
+    font-size: 0.96rem;
+    line-height: 1.5;
+    font-weight: 700;
+  }
+
+  .exp-word {
+    color: #2563EB;
+    font-weight: 900;
+  }
+
+  .exp-tag {
+    display: inline-block;
+    background: #F3E8FF;
+    color: #7E22CE;
+    padding: 1px 8px;
+    border-radius: 8px;
+    font-weight: 800;
+    font-size: 0.88rem;
+    margin: 0 4px;
+  }
+
+  .exp-meaning {
+    color: #EA580C;
+    font-weight: 800;
+  }
+
+  .exp-why {
+    background: #F0FDF4;
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-size: 0.96rem;
+    line-height: 1.55;
+    color: #166534;
+    font-weight: 700;
+  }
+
+  /* Summary Footer */
+  .footer-controls {
+    text-align: center;
+    margin-top: 34px;
+  }
+
+  .summary-btn {
+    background: linear-gradient(135deg, #00D26A, #00B894);
+    color: #FFF;
+    border: none;
+    border-radius: 20px;
+    padding: 16px 38px;
+    font-family: inherit;
+    font-size: 1.2rem;
+    font-weight: 900;
+    cursor: pointer;
+    box-shadow: 0 6px 0 #008F47, 0 12px 24px rgba(0, 0, 0, 0.2);
+    transition: transform 0.15s;
+  }
+
+  .summary-btn:hover {
+    transform: scale(1.04);
+  }
+
+  .summary-btn:active {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 #008F47;
+  }
+
+  /* Modal Popup */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.72);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .modal-card {
+    background: #FFF;
+    border-radius: 28px;
+    max-width: 480px;
+    width: 100%;
+    padding: 32px 26px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    border: 4px solid #FDCB6E;
+    animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  @keyframes popIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+
+  .modal-score {
+    font-size: 2.6rem;
+    font-weight: 900;
+    color: #00D26A;
+    margin: 12px 0;
+  }
+
+  .modal-praise {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #334155;
+    line-height: 1.5;
+    margin-bottom: 20px;
+  }
+
+  .close-modal-btn {
+    background: #8854C0;
+    color: #FFF;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 14px;
+    font-family: inherit;
+    font-weight: 900;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #5B21B6;
+  }
+
+  /* Confetti Canvas */
+  #confetti-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 998;
+  }
+
+  @media (max-width: 640px) {
+    .options-grid {
+      grid-template-columns: 1fr;
+    }
+    .student-info-bar {
+      grid-template-columns: 1fr 1fr;
+    }
+    .test-title {
+      font-size: 1.35rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="bg-pattern"></div>
+<canvas id="confetti-canvas"></canvas>
+
+<div class="container">
+  <div class="header-card">
+    <div class="teacher-tag">👩‍🏫 Giáo viên tạo: Ms Lê Hằng English</div>
+    <div class="promo-heading">🌟 Đăng kí học tiếng anh 1-12, IELTS vui lòng liên hệ Ms Lê Hằng, zalo 0584 965 348.</div>
+
+    <div class="main-title-box">
+      <div class="brand-name">MS LÊ HẰNG ENGLISH</div>
+      <h1 class="test-title">BÀI KIỂM TRA NGỮ PHÁP CUỐI THÁNG 11</h1>
+      <div class="test-meta">Lớp: Pre IE | Người tạo: Ms Lê Hằng English | Số lượng: 100 câu trắc nghiệm (11 chuyên đề)</div>
+    </div>
+
+    <div class="student-info-bar">
+      <div>Họ và tên học viên:<input type="text" placeholder="Nhập họ tên..."></div>
+      <div>Lớp:<input type="text" value="Pre IE"></div>
+      <div>Ngày kiểm tra:<input type="date"></div>
+      <div class="live-score-pill">Điểm số:<br><span id="live-score">0</span> / 100</div>
+    </div>
+
+    <div class="instructions-text">
+      <strong>Hướng dẫn làm bài:</strong> Chọn một phương án đúng nhất (A, B, C hoặc D) để hoàn thành mỗi câu dưới đây. Đề kiểm tra bao quát lần lượt 11 chuyên đề ngữ pháp trọng tâm của khóa học.
+    </div>
+
+    <div class="warning-box">
+      <div class="warning-title">⚠️ LỜI NHẮC CỰC KỲ QUAN TRỌNG ⚠️</div>
+      <p>Chỉ có đọc kỹ giải thích ngay sau mỗi câu, sau đó ghi lại từ vựng/cấu trúc mới vào vở để học thì mới thực sự giỏi lên.</p>
+      <p>Làm cho xong mà không đọc giải thích hay đọc qua loa không ghi chép thì chỉ tốn thời gian vô ích!</p>
+      <div class="warning-highlight">* Kéo tới đâu, làm tới đó! *</div>
+    </div>
+  </div>
+
+  <div id="quiz-root"></div>
+
+  <div class="footer-controls">
+    <button class="summary-btn" onclick="showSummary()">🏆 Tổng kết kết quả</button>
+  </div>
+</div>
+
+<div class="modal-overlay" id="summary-modal">
+  <div class="modal-card">
+    <h2 style="color:#6D28D9; font-weight:900;">🎉 KẾT QUẢ BÀI LÀM 🎉</h2>
+    <div class="modal-score" id="final-score-text">0 / 100</div>
+    <div class="modal-praise" id="final-praise-text"></div>
+    <button class="close-modal-btn" onclick="closeSummary()">Tiếp tục xem lại bài</button>
+  </div>
+</div>
+
+<script>
+const SECTIONS = [
+  { title: "Chuyên đề 1: Bốn thì tiếng Anh cơ bản (Câu 1 – 9)", start: 1, end: 9 },
+  { title: "Chuyên đề 2: Sự hoà hợp giữa chủ ngữ và động từ (Câu 10 – 18)", start: 10, end: 18 },
+  { title: "Chuyên đề 3: Câu bị động (Câu 19 – 27)", start: 19, end: 27 },
+  { title: "Chuyên đề 4: Mệnh đề quan hệ (Câu 28 – 36)", start: 28, end: 36 },
+  { title: "Chuyên đề 5: Giới từ cơ bản & Giới từ học thuật (Câu 37 – 45)", start: 37, end: 45 },
+  { title: "Chuyên đề 6: Danh từ & Mạo từ (Câu 46 – 54)", start: 46, end: 54 },
+  { title: "Chuyên đề 7: Dạng động từ & Động từ khuyết thiếu (Câu 55 – 63)", start: 55, end: 63 },
+  { title: "Chuyên đề 8: Tính từ & Trạng từ (Câu 64 – 72)", start: 64, end: 72 },
+  { title: "Chuyên đề 9: Các phép so sánh cơ bản & đặc biệt (Câu 73 – 81)", start: 73, end: 81 },
+  { title: "Chuyên đề 10: Liên từ (Nguyên nhân – Kết quả, Nhượng bộ, Mục đích) & Câu điều kiện (Câu 82 – 90)", start: 82, end: 90 },
+  { title: "Chuyên đề 11: Tổng hợp ngữ pháp nâng cao trong ngữ cảnh IELTS Academic (Câu 91 – 100)", start: 91, end: 100 }
+];
+
+const QUESTIONS = [
+  {
+    id: 1,
+    q: "Photosynthetic organisms __________ (convert) sunlight into chemical energy, forming the base of most food chains.",
+    opts: ["convert", "converted", "are converting", "will convert"],
+    ans: "convert",
+    banner: "Chuyên đề 1: Bốn thì tiếng Anh cơ bản — Chọn một phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "convert", tag: "[ Hiện tại đơn - số nhiều ]", m: "chuyển hóa (diễn tả sự thật khoa học hiển nhiên)" },
+      { w: "converted", tag: "[ Quá khứ đơn ]", m: "đã chuyển hóa (sai thì)" },
+      { w: "are converting", tag: "[ Hiện tại tiếp diễn ]", m: "đang chuyển hóa (sai ngữ cảnh sự thật chung)" },
+      { w: "will convert", tag: "[ Tương lai đơn ]", m: "sẽ chuyển hóa (sai thì)" }
+    ],
+    why: "Câu diễn tả một chân lý, quy luật sinh học tự nhiên (sinh vật quang hợp chuyển hóa ánh sáng mặt trời thành năng lượng hóa học) và chủ ngữ 'Photosynthetic organisms' là số nhiều nên dùng động từ nguyên thể 'convert'."
+  },
+  {
+    id: 2,
+    q: "In 1953, Watson and Crick __________ (propose) the double-helix model of DNA structure.",
+    opts: ["propose", "proposed", "are proposing", "will propose"],
+    ans: "proposed",
+    banner: "Chuyên đề 1: Bốn thì tiếng Anh cơ bản — Chọn một phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "propose", tag: "[ Hiện tại đơn ]", m: "đề xuất (sai mốc thời gian quá khứ)" },
+      { w: "proposed", tag: "[ Quá khứ đơn - V2/ed ]", m: "đã đề xuất (sự kiện xảy ra năm 1953)" },
+      { w: "are proposing", tag: "[ Hiện tại tiếp diễn ]", m: "đang đề xuất (sai thì)" },
+      { w: "will propose", tag: "[ Tương lai đơn ]", m: "sẽ đề xuất (sai thì)" }
+    ],
+    why: "Có trạng ngữ chỉ thời gian xác định trong quá khứ 'In 1953' (vào năm 1953) nên bắt buộc chia ở thì Quá khứ đơn 'proposed'."
+  },
+  {
+    id: 3,
+    q: "At present, marine biologists __________ (monitor) whale migration routes using satellite tracking devices.",
+    opts: ["monitor", "monitored", "are monitoring", "will monitor"],
+    ans: "are monitoring",
+    banner: "Chuyên đề 1: Bốn thì tiếng Anh cơ bản — Chọn một phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "monitor", tag: "[ Hiện tại đơn ]", m: "theo dõi (chưa nhấn mạnh tính chất đang diễn ra lúc này)" },
+      { w: "monitored", tag: "[ Quá khứ đơn ]", m: "đã theo dõi (sai thì)" },
+      { w: "are monitoring", tag: "[ Hiện tại tiếp diễn ]", m: "đang theo dõi (dấu hiệu 'At present')" },
+      { w: "will monitor", tag: "[ Tương lai đơn ]", m: "sẽ theo dõi (sai thì)" }
+    ],
+    why: "Cụm từ 'At present' (hiện tại, lúc này) là dấu hiệu nhận biết đặc trưng của thì Hiện tại tiếp diễn; chủ ngữ 'marine biologists' số nhiều nên chọn 'are monitoring'."
+  },
+  {
+    id: 4,
+    q: "Based on current demographic projections, the global population __________ (reach) nearly ten billion by 2050.",
+    opts: ["reaches", "reached", "are reaching", "will reach"],
+    ans: "will reach",
+    banner: "Chuyên đề 1: Bốn thì tiếng Anh cơ bản — Chọn một phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "reaches", tag: "[ Hiện tại đơn ]", m: "đạt tới (không dùng cho dự báo năm 2050)" },
+      { w: "reached", tag: "[ Quá khứ đơn ]", m: "đã đạt tới (sai thì)" },
+      { w: "are reaching", tag: "[ Hiện tại tiếp diễn ]", m: "đang đạt tới (sai thì và hòa hợp chủ ngữ)" },
+      { w: "will reach", tag: "[ Tương lai đơn ]", m: "sẽ đạt tới (dự đoán tương lai năm 2050)" }
+    ],
+    why: "Dựa vào dự báo nhân khẩu học hiện tại cho mốc thời gian tương lai 'by 2050', ta dùng thì Tương lai đơn 'will reach' để diễn đạt một dự đoán."
+  },
+  {
+    id: 5,
+    q: "During the Bronze Age, early civilisations __________ (develop) trade networks across the Mediterranean.",
+    opts: ["develop", "developed", "are developing", "will develop"],
+    ans: "developed",
+    banner: "Chuyên đề 1: Bốn thì tiếng Anh cơ bản — Chọn một phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "develop", tag: "[ Hiện tại đơn ]", m: "phát triển (sai thời kỳ lịch sử)" },
+      { w: "developed", tag: "[ Quá khứ đơn ]", m: "đã phát triển (Thời kỳ Đồ Đồng đã kết thúc)" },
+      { w: "are developing", tag: "[ Hiện tại tiếp diễn ]", m: "đang phát triển (sai thì)" },
+      { w: "will develop", tag: "[ Tương lai đơn ]", m: "sẽ phát triển (sai thì)" }
+    ],
+    why: "'During the Bronze Age' (trong suốt Thời kỳ Đồ Đồng) là một giai đoạn lịch sử đã chấm dứt hoàn toàn trong quá khứ nên dùng 'developed'."
+  },
+  {
+    id: 6,
+    q: "Sound waves __________ (travel) faster through water than through air due to higher molecular density.",
+    opts: ["travel", "traveled", "are traveling", "will travel"],
+    ans: "travel",
+    banner: "Chuyên đề 1: Bốn thì tiếng Anh cơ bản — Chọn một phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "travel", tag: "[ Hiện tại đơn - số nhiều ]", m: "truyền đi (quy luật vật lý luôn đúng)" },
+      { w: "traveled", tag: "[ Quá khứ đơn ]", m: "đã truyền đi (sai thì)" },
+      { w: "are traveling", tag: "[ Hiện tại tiếp diễn ]", m: "đang truyền đi (sai thì)" },
+      { w: "will travel", tag: "[ Tương lai đơn ]", m: "sẽ truyền đi (sai thì)" }
+    ],
+    why: "Sóng âm truyền trong nước nhanh hơn trong không khí là một sự thật vật lý luôn đúng; chủ ngữ 'Sound waves' số nhiều nên chọn 'travel'."
+  },
+  {
+    id: 7,
+    q: "Scientists __________ (currently / investigate) whether microplastics can cross the human blood-brain barrier.",
+    opts: ["currently investigate", "are currently investigating", "investigated", "will investigate"],
+    ans: "are currently investigating",
+    banner: "Chuyên đề 1: Bốn thì tiếng Anh cơ bản — Chọn một phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "currently investigate", tag: "[ Hiện tại đơn ]", m: "hiện điều tra (thiếu tính chất đang tiến hành)" },
+      { w: "are currently investigating", tag: "[ Hiện tại tiếp diễn ]", m: "hiện đang điều tra (dấu hiệu 'currently')" },
+      { w: "investigated", tag: "[ Quá khứ đơn ]", m: "đã điều tra (sai thì)" },
+      { w: "will investigate", tag: "[ Tương lai đơn ]", m: "sẽ điều tra (sai thì)" }
+    ],
+    why: "Trạng từ 'currently' (hiện nay, đang) đi với thì Hiện tại tiếp diễn để diễn tả hành động nghiên cứu đang diễn ra trong giai đoạn hiện tại."
+  },
+  {
+    id: 8,
+    q: "Last autumn, severe droughts __________ (devastate) wheat harvests across southern Europe.",
+    opts: ["devastate", "devastated", "are devastating", "will devastate"],
+    ans: "devastated",
+    banner: "Chuyên đề 1: Bốn thì tiếng Anh cơ bản — Chọn một phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "devastate", tag: "[ Hiện tại đơn ]", m: "tàn phá (sai mốc thời gian)" },
+      { w: "devastated", tag: "[ Quá khứ đơn ]", m: "đã tàn phá (dấu hiệu 'Last autumn')" },
+      { w: "are devastating", tag: "[ Hiện tại tiếp diễn ]", m: "đang tàn phá (sai thì)" },
+      { w: "will devastate", tag: "[ Tương lai đơn ]", m: "sẽ tàn phá (sai thì)" }
+    ],
+    why: "'Last autumn' (mùa thu năm ngoái) là dấu hiệu của thì Quá khứ đơn, do đó động từ chia thành 'devastated'."
+  },
+  {
+    id: 9,
+    q: "If the power grid fails during the storm, backup generators __________ (activate) automatically.",
+    opts: ["activate", "activated", "are activating", "will activate"],
+    ans: "will activate",
+    banner: "Chuyên đề 1: Bốn thì tiếng Anh cơ bản — Chọn một phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "activate", tag: "[ Hiện tại đơn ]", m: "kích hoạt (không chuẩn bằng mệnh đề chính loại 1 ở đây)" },
+      { w: "activated", tag: "[ Quá khứ đơn ]", m: "đã kích hoạt (sai thì)" },
+      { w: "are activating", tag: "[ Hiện tại tiếp diễn ]", m: "đang kích hoạt (sai cấu trúc câu điều kiện)" },
+      { w: "will activate", tag: "[ Tương lai đơn - Câu ĐK loại 1 ]", m: "sẽ kích hoạt" }
+    ],
+    why: "Câu điều kiện loại 1 diễn tả giả định có thể xảy ra ở hiện tại/tương lai: If + S + V(hiện tại đơn - 'fails'), S + will + V(nguyên thể - 'will activate')."
+  },
+  {
+    id: 10,
+    q: "The rise in global sea levels __________ (pose) a direct threat to low-lying island nations.",
+    opts: ["poses", "pose", "are posing", "have posed"],
+    ans: "poses",
+    banner: "Chuyên đề 2: Sự hoà hợp giữa chủ ngữ và động từ — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "poses", tag: "[ Động từ số ít ]", m: "đặt ra, gây ra (chia theo danh từ chính 'The rise')" },
+      { w: "pose", tag: "[ Động từ số nhiều ]", m: "đặt ra (sai vì nhầm chủ ngữ là 'levels')" },
+      { w: "are posing", tag: "[ Hiện tại tiếp diễn số nhiều ]", m: "đang gây ra (sai số)" },
+      { w: "have posed", tag: "[ Hiện tại hoàn thành số nhiều ]", m: "đã gây ra (sai số)" }
+    ],
+    why: "Trong cụm danh từ 'The rise in global sea levels', danh từ trung tâm làm chủ ngữ chính là 'The rise' (sự dâng lên - số ít), nên động từ phải chia số ít là 'poses'."
+  },
+  {
+    id: 11,
+    q: "A variety of factors __________ (contribute) to employee burnout in high-pressure corporate environments.",
+    opts: ["contributes", "contribute", "is contributing", "has contributed"],
+    ans: "contribute",
+    banner: "Chuyên đề 2: Sự hoà hợp giữa chủ ngữ và động từ — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "contributes", tag: "[ Động từ số ít ]", m: "góp phần (sai quy tắc 'A variety of + N số nhiều')" },
+      { w: "contribute", tag: "[ Động từ số nhiều ]", m: "góp phần, dẫn đến (chia số nhiều)" },
+      { w: "is contributing", tag: "[ Hiện tại tiếp diễn số ít ]", m: "đang góp phần (sai số)" },
+      { w: "has contributed", tag: "[ Hiện tại hoàn thành số ít ]", m: "đã góp phần (sai số)" }
+    ],
+    why: "Cấu trúc 'A variety of + Danh từ số nhiều' (nhiều yếu tố đa dạng) luôn đi với động từ chia ở dạng số nhiều là 'contribute'."
+  },
+  {
+    id: 12,
+    q: "Neither the lead architect nor the engineers __________ (be) aware of the structural flaw prior to inspection.",
+    opts: ["was", "is", "were", "has been"],
+    ans: "were",
+    banner: "Chuyên đề 2: Sự hoà hợp giữa chủ ngữ và động từ — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "was", tag: "[ Quá khứ đơn số ít ]", m: "đã (sai vì chủ ngữ gần động từ là số nhiều)" },
+      { w: "is", tag: "[ Hiện tại đơn số ít ]", m: "là (sai cả thì và số)" },
+      { w: "were", tag: "[ Quá khứ đơn số nhiều ]", m: "đã (chia theo 'the engineers')" },
+      { w: "has been", tag: "[ Hiện tại hoàn thành số ít ]", m: "đã từng (sai số)" }
+    ],
+    why: "Với cấu trúc 'Neither S1 nor S2', động từ chia theo chủ ngữ gần nó nhất là S2 ('the engineers' - số nhiều). Ngữ cảnh 'prior to inspection' (trước cuộc kiểm tra) ở quá khứ nên chọn 'were'."
+  },
+  {
+    id: 13,
+    q: "Every citizen over the age of eighteen __________ (have) the legal right to vote in national elections.",
+    opts: ["have", "has", "are having", "were having"],
+    ans: "has",
+    banner: "Chuyên đề 2: Sự hoà hợp giữa chủ ngữ và động từ — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "have", tag: "[ Động từ số nhiều ]", m: "có (sai vì 'Every + N số ít' luôn chia số ít)" },
+      { w: "has", tag: "[ Động từ số ít ]", m: "có (chia theo 'Every citizen')" },
+      { w: "are having", tag: "[ Hiện tại tiếp diễn ]", m: "đang có (sai cả số và tính chất động từ tĩnh)" },
+      { w: "were having", tag: "[ Quá khứ tiếp diễn ]", m: "đã đang có (sai thì và số)" }
+    ],
+    why: "Chủ ngữ bắt đầu bằng 'Every + danh từ số ít' ('Every citizen' - mỗi công dân) luôn đi với động từ chia ở ngôi thứ ba số ít là 'has'."
+  },
+  {
+    id: 14,
+    q: "High-speed rail, together with electric buses, __________ (offer) a sustainable alternative to domestic flights.",
+    opts: ["offer", "are offering", "offers", "have offered"],
+    ans: "offers",
+    banner: "Chuyên đề 2: Sự hoà hợp giữa chủ ngữ và động từ — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "offer", tag: "[ Động từ số nhiều ]", m: "cung cấp (sai vì bị nhiễu bởi 'electric buses')" },
+      { w: "are offering", tag: "[ Hiện tại tiếp diễn số nhiều ]", m: "đang cung cấp (sai số)" },
+      { w: "offers", tag: "[ Động từ số ít ]", m: "cung cấp, mang lại (chia theo chủ ngữ S1)" },
+      { w: "have offered", tag: "[ Hiện tại hoàn thành số nhiều ]", m: "đã cung cấp (sai số)" }
+    ],
+    why: "Khi hai chủ ngữ nối với nhau bằng 'together with' (cùng với), động từ chia theo chủ ngữ thứ nhất là 'High-speed rail' (đường sắt cao tốc - danh từ không đếm được/số ít), do đó chọn 'offers'."
+  },
+  {
+    id: 15,
+    q: "The statistics released by the Ministry of Health __________ (indicate) a decline in childhood vaccination rates.",
+    opts: ["indicates", "is indicating", "was indicating", "indicate"],
+    ans: "indicate",
+    banner: "Chuyên đề 2: Sự hoà hợp giữa chủ ngữ và động từ — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "indicates", tag: "[ Động từ số ít ]", m: "chỉ ra (chỉ dùng khi 'statistics' nghĩa là môn thống kê học)" },
+      { w: "is indicating", tag: "[ Hiện tại tiếp diễn số ít ]", m: "đang chỉ ra (sai số)" },
+      { w: "was indicating", tag: "[ Quá khứ tiếp diễn số ít ]", m: "đã đang chỉ ra (sai số)" },
+      { w: "indicate", tag: "[ Động từ số nhiều ]", m: "chỉ ra, cho thấy (các số liệu thống kê)" }
+    ],
+    why: "Ở đây 'The statistics' mang nghĩa là 'các số liệu thống kê' (danh từ số nhiều), không phải môn học Thống kê, nên động từ chia ở dạng số nhiều 'indicate'."
+  },
+  {
+    id: 16,
+    q: "Fifty kilometres __________ (be) a considerable distance to commute daily without reliable public transit.",
+    opts: ["is", "are", "were", "have been"],
+    ans: "is",
+    banner: "Chuyên đề 2: Sự hoà hợp giữa chủ ngữ và động từ — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "is", tag: "[ Động từ số ít ]", m: "là (đơn vị đo khoảng cách được coi là một tổng thể)" },
+      { w: "are", tag: "[ Động từ số nhiều ]", m: "là (sai quy tắc đơn vị đo lường)" },
+      { w: "were", tag: "[ Quá khứ số nhiều ]", m: "đã là (sai thì và số)" },
+      { w: "have been", tag: "[ Hiện tại hoàn thành số nhiều ]", m: "đã là (sai số)" }
+    ],
+    why: "Các danh từ chỉ khoảng cách, thời gian, tiền bạc ('Fifty kilometres' - 50 km) khi xét như một đơn vị/một quãng đường thống nhất thì chia động từ số ít 'is'."
+  },
+  {
+    id: 17,
+    q: "Either the parent company or its regional subsidiaries __________ (be) responsible for environmental compliance.",
+    opts: ["is", "are", "was", "has been"],
+    ans: "are",
+    banner: "Chuyên đề 2: Sự hoà hợp giữa chủ ngữ và động từ — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "is", tag: "[ Động từ số ít ]", m: "là (sai vì chủ ngữ gần động từ là số nhiều)" },
+      { w: "are", tag: "[ Động từ số nhiều ]", m: "là (chia theo 'its regional subsidiaries')" },
+      { w: "was", tag: "[ Quá khứ số ít ]", m: "đã là (sai thì và số)" },
+      { w: "has been", tag: "[ Hiện tại hoàn thành số ít ]", m: "đã là (sai số)" }
+    ],
+    why: "Với cấu trúc 'Either S1 or S2', động từ chia theo chủ ngữ S2 gần nó nhất là 'its regional subsidiaries' (các công ty con khu vực - số nhiều), nên chọn 'are'."
+  },
+  {
+    id: 18,
+    q: "One of the primary causes of soil salinisation __________ (be) poorly managed irrigation in arid regions.",
+    opts: ["are", "were", "is", "have been"],
+    ans: "is",
+    banner: "Chuyên đề 2: Sự hoà hợp giữa chủ ngữ và động từ — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "are", tag: "[ Động từ số nhiều ]", m: "là (sai vì bị nhiễu bởi 'causes')" },
+      { w: "were", tag: "[ Quá khứ số nhiều ]", m: "đã là (sai thì và số)" },
+      { w: "is", tag: "[ Động từ số ít ]", m: "là (chia theo 'One of + N số nhiều')" },
+      { w: "have been", tag: "[ Hiện tại hoàn thành số nhiều ]", m: "đã là (sai số)" }
+    ],
+    why: "Cấu trúc 'One of the + danh từ số nhiều' (một trong những nguyên nhân chính) lấy 'One' làm chủ ngữ chính nên động từ luôn chia ở số ít là 'is'."
+  },
+  {
+    id: 19,
+    q: "Vast quantities of methane __________ (release) into the atmosphere as Arctic permafrost thaws.",
+    opts: ["release", "is released", "were released", "are released"],
+    ans: "are released",
+    banner: "Chuyên đề 3: Câu bị động — Chọn phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "release", tag: "[ Chủ động ]", m: "thải ra (khí metan không tự thải ra mà bị giải phóng)" },
+      { w: "is released", tag: "[ Bị động số ít ]", m: "được giải phóng (sai số vì 'Vast quantities' số nhiều)" },
+      { w: "were released", tag: "[ Bị động quá khứ ]", m: "đã được giải phóng (vế sau 'thaws' ở hiện tại đơn)" },
+      { w: "are released", tag: "[ Bị động hiện tại đơn số nhiều ]", m: "bị giải phóng ra" }
+    ],
+    why: "Chủ ngữ 'Vast quantities of methane' (số nhiều) chịu tác động của hành động giải phóng khí nên phải chia bị động; vế sau 'as Arctic permafrost thaws' ở hiện tại đơn nên chọn 'are released'."
+  },
+  {
+    id: 20,
+    q: "The Gutenberg printing press __________ (invent) in the mid-fifteenth century, revolutionising book production.",
+    opts: ["was invented", "invented", "is invented", "were invented"],
+    ans: "was invented",
+    banner: "Chuyên đề 3: Câu bị động — Chọn phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "was invented", tag: "[ Bị động quá khứ đơn số ít ]", m: "được phát minh" },
+      { w: "invented", tag: "[ Chủ động quá khứ ]", m: "đã phát minh (máy in không tự phát minh ra chính nó)" },
+      { w: "is invented", tag: "[ Bị động hiện tại ]", m: "được phát minh (sai mốc thời gian thế kỷ 15)" },
+      { w: "were invented", tag: "[ Bị động quá khứ số nhiều ]", m: "được phát minh (sai số)" }
+    ],
+    why: "Máy in Gutenberg (số ít) được phát minh vào giữa thế kỷ 15 ('in the mid-fifteenth century'), nên dùng bị động thì Quá khứ đơn 'was invented'."
+  },
+  {
+    id: 21,
+    q: "New desalination plants __________ (build) along the coast to address chronic freshwater shortages.",
+    opts: ["are building", "are being built", "is being built", "were built"],
+    ans: "are being built",
+    banner: "Chuyên đề 3: Câu bị động — Chọn phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "are building", tag: "[ Chủ động tiếp diễn ]", m: "đang xây dựng (nhà máy không tự xây)" },
+      { w: "are being built", tag: "[ Bị động hiện tại tiếp diễn số nhiều ]", m: "đang được xây dựng" },
+      { w: "is being built", tag: "[ Bị động hiện tại tiếp diễn số ít ]", m: "đang được xây dựng (sai số)" },
+      { w: "were built", tag: "[ Bị động quá khứ ]", m: "đã được xây dựng (không có dấu hiệu quá khứ)" }
+    ],
+    why: "Các nhà máy khử mặn mới ('New desalination plants' - số nhiều) đang được xây dựng dọc bờ biển để giải quyết tình trạng thiếu nước ngọt hiện nay -> dùng bị động Hiện tại tiếp diễn 'are being built'."
+  },
+  {
+    id: 22,
+    q: "By next year, all municipal buses in the district __________ (replace) with zero-emission models.",
+    opts: ["will replace", "are replaced", "will have been replaced", "have been replaced"],
+    ans: "will have been replaced",
+    banner: "Chuyên đề 3: Câu bị động — Chọn phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "will replace", tag: "[ Chủ động tương lai đơn ]", m: "sẽ thay thế (sai nghĩa bị động)" },
+      { w: "are replaced", tag: "[ Bị động hiện tại đơn ]", m: "được thay thế (sai dấu hiệu 'By next year')" },
+      { w: "will have been replaced", tag: "[ Bị động tương lai hoàn thành ]", m: "sẽ đã được thay thế" },
+      { w: "have been replaced", tag: "[ Bị động hiện tại hoàn thành ]", m: "đã được thay thế (sai mốc tương lai)" }
+    ],
+    why: "Cụm từ 'By next year' (tính đến trước năm sau) là dấu hiệu của thì Tương lai hoàn thành; xe buýt được thay thế (bị động) nên dùng 'will have been replaced'."
+  },
+  {
+    id: 23,
+    q: "Important archaeological artefacts __________ (uncover) during excavations for the new underground railway.",
+    opts: ["uncovered", "was uncovered", "are uncovered", "were uncovered"],
+    ans: "were uncovered",
+    banner: "Chuyên đề 3: Câu bị động — Chọn phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "uncovered", tag: "[ Chủ động quá khứ ]", m: "đã khai quật (hiện vật không tự khai quật)" },
+      { w: "was uncovered", tag: "[ Bị động quá khứ số ít ]", m: "đã được tìm thấy (sai số)" },
+      { w: "are uncovered", tag: "[ Bị động hiện tại ]", m: "được tìm thấy (sai ngữ cảnh quá khứ)" },
+      { w: "were uncovered", tag: "[ Bị động quá khứ đơn số nhiều ]", m: "đã được khai quật / phát hiện" }
+    ],
+    why: "Các hiện vật khảo cổ quan trọng ('Important archaeological artefacts' - số nhiều) đã được phát hiện trong quá trình đào đường sắt ngầm -> dùng bị động Quá khứ đơn 'were uncovered'."
+  },
+  {
+    id: 24,
+    q: "Antibiotic resistance __________ (often / accelerate) by the overuse of medication in livestock farming.",
+    opts: ["is often accelerated", "often accelerates", "are often accelerated", "was often accelerated"],
+    ans: "is often accelerated",
+    banner: "Chuyên đề 3: Câu bị động — Chọn phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "is often accelerated", tag: "[ Bị động hiện tại đơn số ít ]", m: "thường bị thúc đẩy nhanh hơn" },
+      { w: "often accelerates", tag: "[ Chủ động ]", m: "thường thúc đẩy (phía sau có 'by the overuse')" },
+      { w: "are often accelerated", tag: "[ Bị động số nhiều ]", m: "thường bị thúc đẩy (sai số)" },
+      { w: "was often accelerated", tag: "[ Bị động quá khứ ]", m: "đã thường bị thúc đẩy (sai thì)" }
+    ],
+    why: "Phía sau có 'by the overuse of medication' (bởi việc lạm dụng thuốc) nên câu mang nghĩa bị động; chủ ngữ 'Antibiotic resistance' (sự kháng kháng sinh) là danh từ không đếm được nên chia 'is often accelerated'."
+  },
+  {
+    id: 25,
+    q: "The manuscript __________ (translate) into twelve languages before it gained international acclaim.",
+    opts: ["translated", "had been translated", "was translating", "has been translated"],
+    ans: "had been translated",
+    banner: "Chuyên đề 3: Câu bị động — Chọn phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "translated", tag: "[ Chủ động quá khứ ]", m: "đã dịch (bản thảo không tự dịch)" },
+      { w: "had been translated", tag: "[ Bị động quá khứ hoàn thành ]", m: "đã được dịch (xảy ra trước 'gained')" },
+      { w: "was translating", tag: "[ Chủ động quá khứ tiếp diễn ]", m: "đang dịch (sai nghĩa bị động)" },
+      { w: "has been translated", tag: "[ Bị động hiện tại hoàn thành ]", m: "đã được dịch (sai mốc quá khứ 'before it gained')" }
+    ],
+    why: "Hành động bản thảo được dịch ra 12 thứ tiếng xảy ra trước một hành động quá khứ khác ('before it gained international acclaim') và mang nghĩa bị động nên dùng 'had been translated'."
+  },
+  {
+    id: 26,
+    q: "Strict safety protocols must __________ (follow) whenever hazardous chemicals are handled in laboratories.",
+    opts: ["follow", "being followed", "be followed", "have followed"],
+    ans: "be followed",
+    banner: "Chuyên đề 3: Câu bị động — Chọn phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "follow", tag: "[ Chủ động nguyên thể ]", m: "tuân theo (quy trình phải được tuân thủ)" },
+      { w: "being followed", tag: "[ Sai dạng động từ ]", m: "không đi sau 'must'" },
+      { w: "be followed", tag: "[ Bị động động từ khuyết thiếu ]", m: "được tuân thủ (must + be + V3/ed)" },
+      { w: "have followed", tag: "[ Chủ động hoàn thành ]", m: "đã tuân theo (sai nghĩa)" }
+    ],
+    why: "Cấu trúc bị động với động từ khuyết thiếu: Modal verb (must) + be + V3/ed ('be followed' - phải được tuân thủ nghiêm ngặt)."
+  },
+  {
+    id: 27,
+    q: "It __________ (widely / acknowledge) that early childhood education yields high longterm social returns.",
+    opts: ["widely acknowledges", "are widely acknowledged", "was widely acknowledged", "is widely acknowledged"],
+    ans: "is widely acknowledged",
+    banner: "Chuyên đề 3: Câu bị động — Chọn phương án đúng nhất để hoàn thành câu.",
+    analysis: [
+      { w: "widely acknowledges", tag: "[ Chủ động ]", m: "công nhận rộng rãi (sai cấu trúc bị động khách quan)" },
+      { w: "are widely acknowledged", tag: "[ Bị động số nhiều ]", m: "được công nhận (sai vì chủ ngữ giả 'It' số ít)" },
+      { w: "was widely acknowledged", tag: "[ Bị động quá khứ ]", m: "đã được công nhận (vế sau 'yields' ở hiện tại)" },
+      { w: "is widely acknowledged", tag: "[ Bị động hiện tại đơn số ít ]", m: "được công nhận rộng rãi rằng" }
+    ],
+    why: "Cấu trúc bị động khách quan ở hiện tại: 'It is + trạng từ + V3/ed + that + mệnh đề' ('It is widely acknowledged that...' - Người ta công nhận rộng rãi rằng...)."
+  },
+  {
+    id: 28,
+    q: "Ecosystems __________ lack genetic diversity are far more susceptible to sudden disease outbreaks.",
+    opts: ["that", "who", "whom", "where"],
+    ans: "that",
+    banner: "Chuyên đề 4: Mệnh đề quan hệ — Chọn đại từ/trạng từ quan hệ đúng nhất.",
+    analysis: [
+      { w: "that", tag: "[ Đại từ quan hệ chỉ vật/sự việc ]", m: "mà (thay cho 'Ecosystems' và làm chủ ngữ)" },
+      { w: "who", tag: "[ Đại từ quan hệ chỉ người ]", m: "người mà (sai danh từ tiền ngữ)" },
+      { w: "whom", tag: "[ Đại từ quan hệ tân ngữ chỉ người ]", m: "người mà (sai cả nghĩa và chức năng)" },
+      { w: "where", tag: "[ Trạng từ quan hệ chỉ nơi chốn ]", m: "nơi mà (phía sau là động từ 'lack' nên không dùng where)" }
+    ],
+    why: "Danh từ đứng trước là 'Ecosystems' (các hệ sinh thái - chỉ vật), phía sau là động từ 'lack' nên cần đại từ quan hệ làm chủ ngữ chỉ vật là 'that' (hoặc which)."
+  },
+  {
+    id: 29,
+    q: "Alan Turing, __________ work laid the foundations for modern computing, played a key role at Bletchley Park.",
+    opts: ["who", "whose", "which", "whom"],
+    ans: "whose",
+    banner: "Chuyên đề 4: Mệnh đề quan hệ — Chọn đại từ/trạng từ quan hệ đúng nhất.",
+    analysis: [
+      { w: "who", tag: "[ Đại từ quan hệ chỉ người ]", m: "người mà (không đi trực tiếp trước danh từ 'work')" },
+      { w: "whose", tag: "[ Đại từ quan hệ sở hữu ]", m: "có ... / của người mà (whose + work = công trình của ông)" },
+      { w: "which", tag: "[ Đại từ quan hệ chỉ vật ]", m: "cái mà (Alan Turing là tên người)" },
+      { w: "whom", tag: "[ Đại từ quan hệ tân ngữ ]", m: "người mà (không chỉ sở hữu)" }
+    ],
+    why: "Phía sau chỗ trống là danh từ 'work' (công trình nghiên cứu thuộc về Alan Turing), diễn đạt quan hệ sở hữu nên dùng 'whose'."
+  },
+  {
+    id: 30,
+    q: "The era __________ mass tourism began to flourish coincided with the expansion of commercial aviation.",
+    opts: ["where", "which", "when", "whose"],
+    ans: "when",
+    banner: "Chuyên đề 4: Mệnh đề quan hệ — Chọn đại từ/trạng từ quan hệ đúng nhất.",
+    analysis: [
+      { w: "where", tag: "[ Trạng từ chỉ nơi chốn ]", m: "nơi mà (sai vì 'The era' là kỷ nguyên/thời kỳ)" },
+      { w: "which", tag: "[ Đại từ chỉ vật ]", m: "cái mà (thiếu giới từ 'in' nếu dùng which)" },
+      { w: "when", tag: "[ Trạng từ quan hệ chỉ thời gian ]", m: "khi mà (thay thế cho 'The era' = in which)" },
+      { w: "whose", tag: "[ Đại từ sở hữu ]", m: "của cái mà (sai cấu trúc)" }
+    ],
+    why: "Danh từ tiền ngữ 'The era' (kỷ nguyên) chỉ thời gian và mệnh đề sau đã đủ thành phần S-V ('mass tourism began to flourish'), nên dùng trạng từ quan hệ 'when'."
+  },
+  {
+    id: 31,
+    q: "The laboratory __________ the vaccine was formulated adheres to the highest biosafety standards.",
+    opts: ["when", "which", "who", "where"],
+    ans: "where",
+    banner: "Chuyên đề 4: Mệnh đề quan hệ — Chọn đại từ/trạng từ quan hệ đúng nhất.",
+    analysis: [
+      { w: "when", tag: "[ Trạng từ thời gian ]", m: "khi mà (sai vì 'The laboratory' là địa điểm)" },
+      { w: "which", tag: "[ Đại từ chỉ vật ]", m: "cái mà (cần giới từ 'in which' mới đúng)" },
+      { w: "who", tag: "[ Đại từ chỉ người ]", m: "người mà (sai đối tượng)" },
+      { w: "where", tag: "[ Trạng từ quan hệ chỉ nơi chốn ]", m: "nơi mà (vắc-xin được điều chế tại đó)" }
+    ],
+    why: "'The laboratory' (phòng thí nghiệm) chỉ địa điểm nơi diễn ra hành động 'the vaccine was formulated' (vắc-xin được bào chế), nên dùng 'where'."
+  },
+  {
+    id: 32,
+    q: "Consumers __________ prioritise sustainability are willing to pay a premium for ethically sourced products.",
+    opts: ["who", "which", "whom", "whose"],
+    ans: "who",
+    banner: "Chuyên đề 4: Mệnh đề quan hệ — Chọn đại từ/trạng từ quan hệ đúng nhất.",
+    analysis: [
+      { w: "who", tag: "[ Đại từ quan hệ chỉ người ]", m: "người mà (thay cho 'Consumers' và làm chủ ngữ)" },
+      { w: "which", tag: "[ Đại từ chỉ vật ]", m: "cái mà (sai vì người tiêu dùng là người)" },
+      { w: "whom", tag: "[ Đại từ tân ngữ chỉ người ]", m: "người mà (không làm chủ ngữ đứng trước động từ 'prioritise')" },
+      { w: "whose", tag: "[ Đại từ sở hữu ]", m: "của người mà (sai cấu trúc)" }
+    ],
+    why: "'Consumers' (người tiêu dùng) là danh từ chỉ người và chỗ trống đóng vai trò chủ ngữ cho động từ 'prioritise' nên chọn 'who'."
+  },
+  {
+    id: 33,
+    q: "The economist __________ theory predicted the financial crash was later appointed as a government advisor.",
+    opts: ["who", "whose", "whom", "which"],
+    ans: "whose",
+    banner: "Chuyên đề 4: Mệnh đề quan hệ — Chọn đại từ/trạng từ quan hệ đúng nhất.",
+    analysis: [
+      { w: "who", tag: "[ Đại từ chỉ người ]", m: "người mà (không kết hợp trực tiếp với danh từ 'theory')" },
+      { w: "whose", tag: "[ Đại từ quan hệ sở hữu ]", m: "có ... (whose theory = học thuyết của nhà kinh tế đó)" },
+      { w: "whom", tag: "[ Đại từ tân ngữ ]", m: "người mà (sai chức năng)" },
+      { w: "which", tag: "[ Đại từ chỉ vật ]", m: "cái mà (sai đối tượng)" }
+    ],
+    why: "Giữa danh từ chỉ người 'The economist' và danh từ 'theory' (lý thuyết của vị chuyên gia kinh tế) có quan hệ sở hữu, nên điền 'whose'."
+  },
+  {
+    id: 34,
+    q: "The study examined three hundred participants, half of __________ worked irregular night shifts.",
+    opts: ["who", "which", "whom", "whose"],
+    ans: "whom",
+    banner: "Chuyên đề 4: Mệnh đề quan hệ — Chọn đại từ/trạng từ quan hệ đúng nhất.",
+    analysis: [
+      { w: "who", tag: "[ Đại từ chủ ngữ ]", m: "người mà (không đứng sau giới từ 'of')" },
+      { w: "which", tag: "[ Đại từ chỉ vật ]", m: "cái mà ('participants' là người tham gia)" },
+      { w: "whom", tag: "[ Đại từ tân ngữ sau giới từ ]", m: "người mà (half of whom = một nửa trong số họ)" },
+      { w: "whose", tag: "[ Đại từ sở hữu ]", m: "của người mà (sai cấu trúc lượng từ + of)" }
+    ],
+    why: "Sau cụm từ chỉ số lượng kèm giới từ chỉ người ('half of ...' thay cho 'participants'), bắt buộc phải dùng đại từ quan hệ tân ngữ 'whom'."
+  },
+  {
+    id: 35,
+    q: "The primary reason __________ coral reefs are dying is the sustained warming of ocean waters.",
+    opts: ["where", "when", "whose", "why"],
+    ans: "why",
+    banner: "Chuyên đề 4: Mệnh đề quan hệ — Chọn đại từ/trạng từ quan hệ đúng nhất.",
+    analysis: [
+      { w: "where", tag: "[ Trạng từ nơi chốn ]", m: "nơi mà (sai)" },
+      { w: "when", tag: "[ Trạng từ thời gian ]", m: "khi mà (sai)" },
+      { w: "whose", tag: "[ Đại từ sở hữu ]", m: "của cái mà (sai)" },
+      { w: "why", tag: "[ Trạng từ quan hệ chỉ lý do ]", m: "tại sao, vì sao (the reason why...)" }
+    ],
+    why: "Danh từ đứng trước là 'The primary reason' (lý do chính) nên trạng từ quan hệ tương ứng theo sau là 'why'."
+  },
+  {
+    id: 36,
+    q: "Researchers have identified a specific gene __________ regulates circadian rhythms in mammals.",
+    opts: ["which", "who", "whom", "where"],
+    ans: "which",
+    banner: "Chuyên đề 4: Mệnh đề quan hệ — Chọn đại từ/trạng từ quan hệ đúng nhất.",
+    analysis: [
+      { w: "which", tag: "[ Đại từ quan hệ chỉ vật ]", m: "cái mà (thay thế cho 'a specific gene')" },
+      { w: "who", tag: "[ Đại từ chỉ người ]", m: "người mà (sai)" },
+      { w: "whom", tag: "[ Đại từ tân ngữ chỉ người ]", m: "người mà (sai)" },
+      { w: "where", tag: "[ Trạng từ nơi chốn ]", m: "nơi mà (phía sau là động từ 'regulates')" }
+    ],
+    why: "'a specific gene' (một gen cụ thể) là danh từ chỉ vật và đóng vai trò chủ ngữ cho động từ 'regulates' (điều hòa), nên chọn 'which'."
+  },
+  {
+    id: 37,
+    q: "Global carbon dioxide concentrations have risen sharply __________ the pre-industrial era.",
+    opts: ["for", "since", "during", "until"],
+    ans: "since",
+    banner: "Chuyên đề 5: Giới từ cơ bản & Giới từ học thuật — Chọn giới từ đúng nhất.",
+    analysis: [
+      { w: "for", tag: "[ Giới từ + khoảng thời gian ]", m: "trong khoảng (không đi với mốc thời kỳ lịch sử)" },
+      { w: "since", tag: "[ Giới từ + mốc thời gian ]", m: "kể từ (đi với thì Hiện tại hoàn thành 'have risen')" },
+      { w: "during", tag: "[ Giới từ ]", m: "trong suốt (thường dùng với quá khứ đơn)" },
+      { w: "until", tag: "[ Giới từ ]", m: "cho đến khi (sai nghĩa)" }
+    ],
+    why: "Động từ chính chia ở thì Hiện tại hoàn thành ('have risen') kết hợp với mốc thời gian bắt đầu trong quá khứ ('the pre-industrial era' - thời kỳ tiền công nghiệp) nên dùng 'since'."
+  },
+  {
+    id: 38,
+    q: "Most commercial aircraft cruise __________ altitudes between 9,000 and 12,000 metres.",
+    opts: ["in", "on", "at", "to"],
+    ans: "at",
+    banner: "Chuyên đề 5: Giới từ cơ bản & Giới từ học thuật — Chọn giới từ đúng nhất.",
+    analysis: [
+      { w: "in", tag: "[ Giới từ ]", m: "trong (không đi với 'altitudes')" },
+      { w: "on", tag: "[ Giới từ ]", m: "trên (sai kết hợp từ)" },
+      { w: "at", tag: "[ Giới từ chỉ mức độ/độ cao ]", m: "ở mức (cụm cố định: at altitudes of...)" },
+      { w: "to", tag: "[ Giới từ ]", m: "tới (sai nghĩa)" }
+    ],
+    why: "Cụm giới từ cố định trong tiếng Anh học thuật: 'at altitudes (of)...' mang nghĩa 'ở độ cao...'."
+  },
+  {
+    id: 39,
+    q: "In densely populated cities, commuting __________ bicycle is often faster than driving during rush hour.",
+    opts: ["on", "with", "in", "by"],
+    ans: "by",
+    banner: "Chuyên đề 5: Giới từ cơ bản & Giới từ học thuật — Chọn giới từ đúng nhất.",
+    analysis: [
+      { w: "on", tag: "[ Giới từ ]", m: "trên (cần mạo từ 'on a bicycle')" },
+      { w: "with", tag: "[ Giới từ ]", m: "với (sai cách diễn đạt phương tiện)" },
+      { w: "in", tag: "[ Giới từ ]", m: "trong (sai phương tiện)" },
+      { w: "by", tag: "[ Giới từ chỉ phương tiện ]", m: "bằng (by + phương tiện không có mạo từ: by bicycle)" }
+    ],
+    why: "Khi nói di chuyển bằng phương tiện giao thông nói chung (không có mạo từ a/an/the phía trước danh từ), ta dùng 'by' ('by bicycle')."
+  },
+  {
+    id: 40,
+    q: "Excessive screen time in adolescents has been associated __________ disrupted sleep patterns.",
+    opts: ["with", "to", "for", "at"],
+    ans: "with",
+    banner: "Chuyên đề 5: Giới từ cơ bản & Giới từ học thuật — Chọn giới từ đúng nhất.",
+    analysis: [
+      { w: "with", tag: "[ Collocation chuẩn ]", m: "với (be associated with: có liên quan đến)" },
+      { w: "to", tag: "[ Giới từ ]", m: "tới (sai giới từ đi kèm 'associated')" },
+      { w: "for", tag: "[ Giới từ ]", m: "cho (sai)" },
+      { w: "at", tag: "[ Giới từ ]", m: "tại (sai)" }
+    ],
+    why: "Cấu trúc động từ đi kèm giới từ học thuật: 'be associated with something' (có mối liên hệ / gắn liền với điều gì)."
+  },
+  {
+    id: 41,
+    q: "Small island economies are heavily reliant __________ international tourism for foreign exchange.",
+    opts: ["in", "on", "with", "from"],
+    ans: "on",
+    banner: "Chuyên đề 5: Giới từ cơ bản & Giới từ học thuật — Chọn giới từ đúng nhất.",
+    analysis: [
+      { w: "in", tag: "[ Giới từ ]", m: "trong (sai)" },
+      { w: "on", tag: "[ Collocation chuẩn ]", m: "vào (be reliant on/upon: phụ thuộc vào)" },
+      { w: "with", tag: "[ Giới từ ]", m: "với (sai)" },
+      { w: "from", tag: "[ Giới từ ]", m: "từ (sai)" }
+    ],
+    why: "Tính từ 'reliant' (phụ thuộc, dựa dẫm) đi với giới từ 'on' (tương tự 'rely on' / 'dependent on')."
+  },
+  {
+    id: 42,
+    q: "Rapid population growth places immense strain __________ existing healthcare infrastructure.",
+    opts: ["in", "for", "on", "with"],
+    ans: "on",
+    banner: "Chuyên đề 5: Giới từ cơ bản & Giới từ học thuật — Chọn giới từ đúng nhất.",
+    analysis: [
+      { w: "in", tag: "[ Giới từ ]", m: "trong (sai)" },
+      { w: "for", tag: "[ Giới từ ]", m: "cho (sai)" },
+      { w: "on", tag: "[ Collocation chuẩn ]", m: "lên (place strain on: gây áp lực lên)" },
+      { w: "with", tag: "[ Giới từ ]", m: "với (sai)" }
+    ],
+    why: "Cụm từ học thuật thông dụng trong IELTS Writing: 'place/put strain on something' (đặt gánh nặng/áp lực lên cái gì)."
+  },
+  {
+    id: 43,
+    q: "The new legislation aims to protect consumers __________ misleading advertising practices.",
+    opts: ["to", "with", "of", "from"],
+    ans: "from",
+    banner: "Chuyên đề 5: Giới từ cơ bản & Giới từ học thuật — Chọn giới từ đúng nhất.",
+    analysis: [
+      { w: "to", tag: "[ Giới từ ]", m: "tới (sai)" },
+      { w: "with", tag: "[ Giới từ ]", m: "với (sai)" },
+      { w: "of", tag: "[ Giới từ ]", m: "của (sai)" },
+      { w: "from", tag: "[ Collocation chuẩn ]", m: "khỏi (protect sb from sth: bảo vệ ai khỏi cái gì)" }
+    ],
+    why: "Động từ 'protect' đi với giới từ 'from' (hoặc against): 'protect consumers from...' (bảo vệ người tiêu dùng khỏi các chiêu trò quảng cáo sai sự thật)."
+  },
+  {
+    id: 44,
+    q: "The experiment failed to account __________ variations in ambient humidity.",
+    opts: ["for", "to", "with", "on"],
+    ans: "for",
+    banner: "Chuyên đề 5: Giới từ cơ bản & Giới từ học thuật — Chọn giới từ đúng nhất.",
+    analysis: [
+      { w: "for", tag: "[ Phrasal verb chuẩn ]", m: "account for: tính đến, lý giải cho" },
+      { w: "to", tag: "[ Giới từ ]", m: "tới (sai)" },
+      { w: "with", tag: "[ Giới từ ]", m: "với (sai)" },
+      { w: "on", tag: "[ Giới từ ]", m: "trên (sai)" }
+    ],
+    why: "Cụm động từ 'account for' trong ngữ cảnh khoa học có nghĩa là 'tính đến, xem xét đến yếu tố nào đó' (thí nghiệm đã không tính đến sự biến đổi độ ẩm môi trường)."
+  },
+  {
+    id: 45,
+    q: "The factory was closed __________ compliance with updated environmental protection laws.",
+    opts: ["on", "in", "at", "by"],
+    ans: "in",
+    banner: "Chuyên đề 5: Giới từ cơ bản & Giới từ học thuật — Chọn giới từ đúng nhất.",
+    analysis: [
+      { w: "on", tag: "[ Giới từ ]", m: "trên (sai)" },
+      { w: "in", tag: "[ Cụm giới từ cố định ]", m: "in compliance with: tuân thủ theo" },
+      { w: "at", tag: "[ Giới từ ]", m: "tại (sai)" },
+      { w: "by", tag: "[ Giới từ ]", m: "bởi (sai)" }
+    ],
+    why: "Cụm giới từ cố định: 'in compliance with...' mang nghĩa 'để tuân thủ / phù hợp với quy định, luật pháp'."
+  },
+  {
+    id: 46,
+    q: "Accurate __________ (measure) of air pollutants is essential for enforcing environmental standards.",
+    opts: ["measure", "measurable", "measurement", "measured"],
+    ans: "measurement",
+    banner: "Chuyên đề 6: Danh từ & Mạo từ — Chọn từ loại hoặc mạo từ chính xác nhất.",
+    analysis: [
+      { w: "measure", tag: "[ Động từ / Danh từ biện pháp ]", m: "biện pháp / đo lường (không hợp nghĩa sự đo đạc)" },
+      { w: "measurable", tag: "[ Tính từ ]", m: "có thể đo lường được (sau tính từ 'Accurate' cần danh từ)" },
+      { w: "measurement", tag: "[ Danh từ ]", m: "sự đo lường, phép đo" },
+      { w: "measured", tag: "[ Tính từ / V-ed ]", m: "đã được đo (sai từ loại)" }
+    ],
+    why: "Sau tính từ 'Accurate' (chính xác) và trước giới từ 'of' cần một danh từ làm chủ ngữ cho động từ 'is', nên chọn 'measurement' (sự đo lường)."
+  },
+  {
+    id: 47,
+    q: "The library provides free access to academic __________ (research / researches) across all disciplines.",
+    opts: ["researches", "researcher", "researchers", "research"],
+    ans: "research",
+    banner: "Chuyên đề 6: Danh từ & Mạo từ — Chọn từ loại hoặc mạo từ chính xác nhất.",
+    analysis: [
+      { w: "researches", tag: "[ Sai ngữ pháp ]", m: "'research' là danh từ không đếm được nên không thêm 'es'" },
+      { w: "researcher", tag: "[ Danh từ đếm được số ít ]", m: "nhà nghiên cứu (thiếu mạo từ, sai nghĩa)" },
+      { w: "researchers", tag: "[ Danh từ số nhiều ]", m: "các nhà nghiên cứu (không hợp 'truy cập vào...')" },
+      { w: "research", tag: "[ Danh từ không đếm được ]", m: "nghiên cứu học thuật" }
+    ],
+    why: "'research' (nghiên cứu) là danh từ không đếm được trong tiếng Anh, vì vậy không bao giờ thêm '-es' ở dạng số nhiều; chọn 'research'."
+  },
+  {
+    id: 48,
+    q: "Several natural __________ (crisis) have forced governments to rethink disaster preparedness strategies.",
+    opts: ["crises", "crisises", "crisis", "crisises'"],
+    ans: "crises",
+    banner: "Chuyên đề 6: Danh từ & Mạo từ — Chọn từ loại hoặc mạo từ chính xác nhất.",
+    analysis: [
+      { w: "crises", tag: "[ Danh từ số nhiều bất quy tắc ]", m: "các cuộc khủng hoảng (tận cùng -is đổi thành -es)" },
+      { w: "crisises", tag: "[ Sai chính tả ]", m: "không thêm -es trực tiếp sau crisis" },
+      { w: "crisis", tag: "[ Danh từ số ít ]", m: "cuộc khủng hoảng (sai vì có 'Several' và 'have')" },
+      { w: "crisises'", tag: "[ Sai dạng sở hữu ]", m: "không tồn tại dạng này" }
+    ],
+    why: "Sau lượng từ 'Several' (một vài) và trước động từ số nhiều 'have forced' cần danh từ số nhiều. Danh từ gốc Hy Lạp 'crisis' đổi đuôi '-is' thành '-es' -> 'crises'."
+  },
+  {
+    id: 49,
+    q: "The __________ (analysis) conducted by independent auditors revealed major accounting discrepancies. (số nhiều)",
+    opts: ["analysis", "analyses", "analysises", "analysts"],
+    ans: "analyses",
+    banner: "Chuyên đề 6: Danh từ & Mạo từ — Chọn từ loại hoặc mạo từ chính xác nhất.",
+    analysis: [
+      { w: "analysis", tag: "[ Danh từ số ít ]", m: "bản phân tích (đề bài yêu cầu số nhiều)" },
+      { w: "analyses", tag: "[ Danh từ số nhiều bất quy tắc ]", m: "các bản phân tích (đổi -is thành -es)" },
+      { w: "analysises", tag: "[ Sai chính tả ]", m: "sai quy tắc biến đổi số nhiều" },
+      { w: "analysts", tag: "[ Danh từ chỉ người ]", m: "các nhà phân tích (không hợp 'được thực hiện bởi kiểm toán viên')" }
+    ],
+    why: "Tương tự 'crisis', danh từ 'analysis' (sự phân tích) khi chuyển sang số nhiều sẽ biến đổi đuôi '-is' thành '-es' -> 'analyses'."
+  },
+  {
+    id: 50,
+    q: "Adequate __________ (nutritious / nutrition) during infancy is critical for healthy brain development.",
+    opts: ["nutritious", "nutrient", "nutrition", "nutritional"],
+    ans: "nutrition",
+    banner: "Chuyên đề 6: Danh từ & Mạo từ — Chọn từ loại hoặc mạo từ chính xác nhất.",
+    analysis: [
+      { w: "nutritious", tag: "[ Tính từ ]", m: "bổ dưỡng (thiếu danh từ phía sau)" },
+      { w: "nutrient", tag: "[ Danh từ đếm được số ít ]", m: "chất dinh dưỡng (thiếu mạo từ hoặc số nhiều)" },
+      { w: "nutrition", tag: "[ Danh từ không đếm được ]", m: "dinh dưỡng (Adequate nutrition: dinh dưỡng đầy đủ)" },
+      { w: "nutritional", tag: "[ Tính từ ]", m: "thuộc về dinh dưỡng (sai từ loại)" }
+    ],
+    why: "Sau tính từ 'Adequate' (đầy đủ) cần một danh từ không đếm được làm chủ ngữ cho 'is critical', nên chọn 'nutrition' (dinh dưỡng)."
+  },
+  {
+    id: 51,
+    q: "__________ Amazon rainforest plays a crucial role in regulating the Earth's carbon cycle.",
+    opts: ["A", "An", "Ø (không dùng)", "The"],
+    ans: "The",
+    banner: "Chuyên đề 6: Danh từ & Mạo từ — Chọn từ loại hoặc mạo từ chính xác nhất.",
+    analysis: [
+      { w: "A", tag: "[ Mạo từ bất định ]", m: "sai vì Amazon là tên riêng địa lý duy nhất" },
+      { w: "An", tag: "[ Mạo từ bất định ]", m: "sai quy tắc mạo từ với tên sông/rừng" },
+      { w: "Ø (không dùng)", tag: "[ Không mạo từ ]", m: "sai vì đứng trước cụm danh từ 'Amazon rainforest'" },
+      { w: "The", tag: "[ Mạo từ xác định ]", m: "dùng trước tên sông, rừng, đại dương (The Amazon rainforest)" }
+    ],
+    why: "Mạo từ 'The' bắt buộc dùng trước tên riêng của các khu rừng lớn, dòng sông, dãy núi, đại dương ('The Amazon rainforest' - Rừng nhiệt đới Amazon)."
+  },
+  {
+    id: 52,
+    q: "Recent surveys suggest that __________ growing number of graduates prefer remote working arrangements.",
+    opts: ["a", "the", "an", "Ø (không dùng)"],
+    ans: "a",
+    banner: "Chuyên đề 6: Danh từ & Mạo từ — Chọn từ loại hoặc mạo từ chính xác nhất.",
+    analysis: [
+      { w: "a", tag: "[ Cụm lượng từ cố định ]", m: "a growing number of + N số nhiều: ngày càng nhiều..." },
+      { w: "the", tag: "[ Mạo từ xác định ]", m: "'the number of' đi với động từ số ít, ở đây 'prefer' là số nhiều" },
+      { w: "an", tag: "[ Mạo từ ]", m: "sai vì 'growing' bắt đầu bằng phụ âm /g/" },
+      { w: "Ø (không dùng)", tag: "[ Không mạo từ ]", m: "thiếu mạo từ cho danh từ đếm được số ít 'number'" }
+    ],
+    why: "Cấu trúc 'a (growing) number of + Danh từ số nhiều + Động từ số nhiều' ('prefer' chia số nhiều) mang nghĩa 'một số lượng ngày càng tăng sinh viên tốt nghiệp'."
+  },
+  {
+    id: 53,
+    q: "__________ unemployed often require targeted retraining programmes to re-enter the labour market.",
+    opts: ["A", "The", "An", "Ø (không dùng)"],
+    ans: "The",
+    banner: "Chuyên đề 6: Danh từ & Mạo từ — Chọn từ loại hoặc mạo từ chính xác nhất.",
+    analysis: [
+      { w: "A", tag: "[ Mạo từ ]", m: "không dùng 'A + tính từ' để chỉ một nhóm người" },
+      { w: "The", tag: "[ The + Tính từ ]", m: "The unemployed: những người thất nghiệp (nhóm người trong xã hội)" },
+      { w: "An", tag: "[ Mạo từ ]", m: "sai cấu trúc" },
+      { w: "Ø (không dùng)", tag: "[ Không mạo từ ]", m: "tính từ đứng một mình không thể làm chủ ngữ" }
+    ],
+    why: "Cấu trúc 'The + Tính từ' dùng để chỉ một nhóm người có cùng đặc điểm trong xã hội ('The unemployed' = những người thất nghiệp), đi với động từ số nhiều 'require'."
+  },
+  {
+    id: 54,
+    q: "Engineers spent __________ entire decade designing the undersea rail tunnel.",
+    opts: ["a", "the", "an", "Ø (không dùng)"],
+    ans: "an",
+    banner: "Chuyên đề 6: Danh từ & Mạo từ — Chọn từ loại hoặc mạo từ chính xác nhất.",
+    analysis: [
+      { w: "a", tag: "[ Mạo từ ]", m: "sai vì 'entire' bắt đầu bằng nguyên âm /ɪ/" },
+      { w: "the", tag: "[ Mạo từ xác định ]", m: "không hợp nghĩa 'một thập kỷ trọn vẹn' lần đầu nhắc tới" },
+      { w: "an", tag: "[ Mạo từ bất định ]", m: "an entire decade: cả một thập kỷ (trước nguyên âm /ɪ/)" },
+      { w: "Ø (không dùng)", tag: "[ Không mạo từ ]", m: "'decade' là danh từ đếm được số ít nên phải có mạo từ" }
+    ],
+    why: "'decade' là danh từ đếm được số ít, đứng trước nó là tính từ 'entire' (/ɪnˈtaɪər/) bắt đầu bằng nguyên âm nên dùng mạo từ 'an'."
+  },
+  {
+    id: 55,
+    q: "Many traditional retailers struggle __________ (compete) with global e-commerce platforms.",
+    opts: ["competing", "compete", "competed", "to compete"],
+    ans: "to compete",
+    banner: "Chuyên đề 7: Dạng động từ & Động từ khuyết thiếu — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "competing", tag: "[ V-ing ]", m: "sai cấu trúc của động từ 'struggle'" },
+      { w: "compete", tag: "[ V nguyên thể ]", m: "thiếu 'to'" },
+      { w: "competed", tag: "[ V-ed ]", m: "sai dạng động từ" },
+      { w: "to compete", tag: "[ to-V ]", m: "struggle to V: chật vật, vật lộn để làm gì" }
+    ],
+    why: "Cấu trúc động từ: 'struggle + to V' mang nghĩa 'chật vật, gặp khó khăn trong việc làm gì' (chật vật cạnh tranh với các nền tảng thương mại điện tử)."
+  },
+  {
+    id: 56,
+    q: "Heavy rainfall often causes rivers __________ (overflow), inundating nearby farmland.",
+    opts: ["to overflow", "overflow", "overflowing", "overflowed"],
+    ans: "to overflow",
+    banner: "Chuyên đề 7: Dạng động từ & Động từ khuyết thiếu — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "to overflow", tag: "[ Object + to-V ]", m: "cause sb/sth to V: khiến cho cái gì làm gì" },
+      { w: "overflow", tag: "[ V nguyên thể ]", m: "thiếu 'to' sau 'cause + tân ngữ'" },
+      { w: "overflowing", tag: "[ V-ing ]", m: "sai cấu trúc 'cause'" },
+      { w: "overflowed", tag: "[ V-ed ]", m: "sai dạng động từ" }
+    ],
+    why: "Cấu trúc gây khiến: 'cause + tân ngữ (rivers) + to V (to overflow)' nghĩa là 'khiến các con sông tràn bờ'."
+  },
+  {
+    id: 57,
+    q: "Researchers recommend __________ (reduce) refined sugar intake to lower the risk of type 2 diabetes.",
+    opts: ["to reduce", "reducing", "reduce", "reduced"],
+    ans: "reducing",
+    banner: "Chuyên đề 7: Dạng động từ & Động từ khuyết thiếu — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "to reduce", tag: "[ to-V ]", m: "sai vì sau 'recommend' (không có tân ngữ) dùng V-ing" },
+      { w: "reducing", tag: "[ V-ing ]", m: "recommend + V-ing: khuyến nghị làm gì" },
+      { w: "reduce", tag: "[ V nguyên thể ]", m: "sai dạng động từ" },
+      { w: "reduced", tag: "[ V-ed ]", m: "sai dạng động từ" }
+    ],
+    why: "Động từ 'recommend' khi không có tân ngữ chỉ người trực tiếp theo sau thì cộng với danh động từ 'V-ing' ('recommend reducing' - khuyến nghị giảm lượng đường tinh luyện)."
+  },
+  {
+    id: 58,
+    q: "Cities can avoid __________ (create) traffic bottlenecks by investing in integrated bus rapid transit.",
+    opts: ["to create", "create", "creating", "created"],
+    ans: "creating",
+    banner: "Chuyên đề 7: Dạng động từ & Động từ khuyết thiếu — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "to create", tag: "[ to-V ]", m: "sai vì 'avoid' luôn đi với V-ing" },
+      { w: "create", tag: "[ V nguyên thể ]", m: "sai cấu trúc" },
+      { w: "creating", tag: "[ V-ing ]", m: "avoid + V-ing: tránh làm việc gì" },
+      { w: "created", tag: "[ V-ed ]", m: "sai dạng động từ" }
+    ],
+    why: "Sau động từ 'avoid' (tránh) luôn sử dụng dạng 'V-ing' ('avoid creating' - tránh tạo ra các điểm nghẽn giao thông)."
+  },
+  {
+    id: 59,
+    q: "Policymakers __________ (must / could) balance short-term economic growth with longterm ecological stability.",
+    opts: ["could", "might", "needn't", "must"],
+    ans: "must",
+    banner: "Chuyên đề 7: Dạng động từ & Động từ khuyết thiếu — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "could", tag: "[ Khả năng ]", m: "có thể (chưa thể hiện tính cấp thiết bắt buộc)" },
+      { w: "might", tag: "[ Khả năng thấp ]", m: "có lẽ (sai sắc thái)" },
+      { w: "needn't", tag: "[ Không cần thiết ]", m: "không cần (ngược nghĩa hoàn toàn)" },
+      { w: "must", tag: "[ Sự cần thiết / Bắt buộc ]", m: "phải (nhấn mạnh trách nhiệm bắt buộc của nhà hoạch định chính sách)" }
+    ],
+    why: "Ngữ cảnh nhấn mạnh nhiệm vụ cấp thiết và trách nhiệm bắt buộc của các nhà hoạch định chính sách trong việc cân bằng tăng trưởng kinh tế và ổn định sinh thái -> chọn 'must'."
+  },
+  {
+    id: 60,
+    q: "Decades ago, doctors __________ (would / should) frequently make house calls to treat patients in rural villages.",
+    opts: ["would", "should", "must", "can"],
+    ans: "would",
+    banner: "Chuyên đề 7: Dạng động từ & Động từ khuyết thiếu — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "would", tag: "[ Thói quen trong quá khứ ]", m: "thường hay (tương tự 'used to' với hành động lặp lại)" },
+      { w: "should", tag: "[ Lời khuyên ]", m: "nên (không hợp mốc 'Decades ago')" },
+      { w: "must", tag: "[ Bắt buộc ]", m: "phải (sai nghĩa)" },
+      { w: "can", tag: "[ Hiện tại ]", m: "có thể (sai thì quá khứ)" }
+    ],
+    why: "'Decades ago' (nhiều thập kỷ trước) chỉ quá khứ; động từ khuyết thiếu 'would + V' được dùng để diễn tả một thói quen, hành động thường xuyên lặp đi lặp lại trong quá khứ."
+  },
+  {
+    id: 61,
+    q: "Tourists __________ (must not / need not) disturb nesting sea turtles on protected beaches.",
+    opts: ["need not", "must not", "might not", "could not"],
+    ans: "must not",
+    banner: "Chuyên đề 7: Dạng động từ & Động từ khuyết thiếu — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "need not", tag: "[ Không cần thiết ]", m: "không cần (sai sắc thái bảo tồn)" },
+      { w: "must not", tag: "[ Cấm đoán ]", m: "không được phép (nghiêm cấm làm phiền rùa biển)" },
+      { w: "might not", tag: "[ Khả năng ]", m: "có lẽ không (sai nghĩa)" },
+      { w: "could not", tag: "[ Quá khứ / Bất khả thi ]", m: "không thể (sai ngữ cảnh quy định)" }
+    ],
+    why: "Trên các bãi biển được bảo tồn, khách du lịch bị nghiêm cấm làm phiền rùa biển đang làm tổ, nên dùng 'must not' (không được phép)."
+  },
+  {
+    id: 62,
+    q: "The bridge __________ (could / should) have been reinforced earlier, given the steady increase in heavy freight traffic.",
+    opts: ["could", "must", "should", "may"],
+    ans: "should",
+    banner: "Chuyên đề 7: Dạng động từ & Động từ khuyết thiếu — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "could", tag: "[ could have P2 ]", m: "lẽ ra đã có thể làm (nhưng không làm)" },
+      { w: "must", tag: "[ must have P2 ]", m: "chắc hẳn đã (suy đoán chắc chắn trong quá khứ)" },
+      { w: "should", tag: "[ should have P2 ]", m: "lẽ ra nên được làm (tiếc nuối/phê bình việc đã không làm sớm hơn)" },
+      { w: "may", tag: "[ may have P2 ]", m: "có lẽ đã (suy đoán)" }
+    ],
+    why: "Cấu trúc 'should have + V3/ed' (ở đây là bị động 'should have been reinforced') diễn tả một việc lẽ ra nên được thực hiện trong quá khứ nhưng thực tế đã không làm kịp thời."
+  },
+  {
+    id: 63,
+    q: "That fossil __________ (can't / mustn't) be millions of years old; the surrounding rock layer is geologically young.",
+    opts: ["mustn't", "needn't", "oughtn't", "can't"],
+    ans: "can't",
+    banner: "Chuyên đề 7: Dạng động từ & Động từ khuyết thiếu — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "mustn't", tag: "[ Cấm đoán ]", m: "không được phép (không dùng để suy luận logic)" },
+      { w: "needn't", tag: "[ Không cần ]", m: "không cần thiết (sai nghĩa)" },
+      { w: "oughtn't", tag: "[ Lời khuyên ]", m: "không nên (sai nghĩa)" },
+      { w: "can't", tag: "[ Suy luận phủ định chắc chắn ]", m: "không thể nào (dựa vào bằng chứng địa chất)" }
+    ],
+    why: "Để diễn đạt sự suy luận logic chắc chắn điều gì đó không thể đúng ở hiện tại dựa trên bằng chứng ('lớp đá xung quanh còn rất trẻ về mặt địa chất'), ta dùng 'can't + V'."
+  },
+  {
+    id: 64,
+    q: "Investing in early literacy programmes is __________ (vital) for breaking cycles of poverty.",
+    opts: ["vital", "vitally", "vitality", "vitalise"],
+    ans: "vital",
+    banner: "Chuyên đề 8: Tính từ & Trạng từ — Chọn từ loại chính xác nhất.",
+    analysis: [
+      { w: "vital", tag: "[ Tính từ ]", m: "thiết yếu, sống còn (đứng sau động từ to be 'is')" },
+      { w: "vitally", tag: "[ Trạng từ ]", m: "một cách thiết yếu (không đứng một mình sau 'is')" },
+      { w: "vitality", tag: "[ Danh từ ]", m: "sức sống (không hợp cấu trúc 'be + adj + for')" },
+      { w: "vitalise", tag: "[ Động từ ]", m: "tiếp thêm sinh lực (sai từ loại)" }
+    ],
+    why: "Sau động từ liên kết 'is' cần một tính từ để miêu tả tính chất của chủ ngữ, và đi với cấu trúc 'be vital for...' -> chọn 'vital'."
+  },
+  {
+    id: 65,
+    q: "The coastal region is __________ (geographically / geographical) isolated from the country's main industrial centres.",
+    opts: ["geographical", "geographically", "geography", "geographer"],
+    ans: "geographically",
+    banner: "Chuyên đề 8: Tính từ & Trạng từ — Chọn từ loại chính xác nhất.",
+    analysis: [
+      { w: "geographical", tag: "[ Tính từ ]", m: "thuộc về địa lý (không bổ nghĩa cho tính từ 'isolated')" },
+      { w: "geographically", tag: "[ Trạng từ ]", m: "về mặt địa lý (bổ nghĩa cho tính từ 'isolated')" },
+      { w: "geography", tag: "[ Danh từ ]", m: "môn địa lý (sai từ loại)" },
+      { w: "geographer", tag: "[ Danh từ chỉ người ]", m: "nhà địa lý học (sai từ loại)" }
+    ],
+    why: "Đứng trước tính từ 'isolated' (bị cô lập) cần một trạng từ để bổ nghĩa mức độ/phạm vi ('bị cô lập về mặt địa lý'), nên chọn 'geographically'."
+  },
+  {
+    id: 66,
+    q: "Nuclear fusion remains __________ (commercially / commercial) unviable despite decades of scientific progress.",
+    opts: ["commercial", "commerce", "commercially", "commercialise"],
+    ans: "commercially",
+    banner: "Chuyên đề 8: Tính từ & Trạng từ — Chọn từ loại chính xác nhất.",
+    analysis: [
+      { w: "commercial", tag: "[ Tính từ ]", m: "thuộc thương mại (không đứng trước tính từ 'unviable')" },
+      { w: "commerce", tag: "[ Danh từ ]", m: "thương mại (sai từ loại)" },
+      { w: "commercially", tag: "[ Trạng từ ]", m: "về mặt thương mại (bổ nghĩa cho tính từ 'unviable')" },
+      { w: "commercialise", tag: "[ Động từ ]", m: "thương mại hóa (sai từ loại)" }
+    ],
+    why: "Cần một trạng từ đứng trước tính từ 'unviable' (không khả thi) để tạo thành cụm 'commercially unviable' (không khả thi về mặt thương mại)."
+  },
+  {
+    id: 67,
+    q: "The new battery design is __________ (capable) of storing twice as much energy as conventional lithium-ion cells.",
+    opts: ["capably", "capability", "capabilities", "capable"],
+    ans: "capable",
+    banner: "Chuyên đề 8: Tính từ & Trạng từ — Chọn từ loại chính xác nhất.",
+    analysis: [
+      { w: "capably", tag: "[ Trạng từ ]", m: "một cách có năng lực (không đi với 'is ... of')" },
+      { w: "capability", tag: "[ Danh từ số ít ]", m: "khả năng (sai cấu trúc 'be capable of')" },
+      { w: "capabilities", tag: "[ Danh từ số nhiều ]", m: "các khả năng (sai cấu trúc)" },
+      { w: "capable", tag: "[ Tính từ ]", m: "có khả năng (cấu trúc: be capable of + V-ing)" }
+    ],
+    why: "Cấu trúc cố định: 'be capable of + V-ing' (có khả năng làm gì), sau động từ 'is' cần tính từ 'capable'."
+  },
+  {
+    id: 68,
+    q: "Global average temperatures have risen __________ (rapid) since the 1980s.",
+    opts: ["rapidly", "rapid", "rapidity", "rapider"],
+    ans: "rapidly",
+    banner: "Chuyên đề 8: Tính từ & Trạng từ — Chọn từ loại chính xác nhất.",
+    analysis: [
+      { w: "rapidly", tag: "[ Trạng từ ]", m: "một cách nhanh chóng (bổ nghĩa cho động từ 'have risen')" },
+      { w: "rapid", tag: "[ Tính từ ]", m: "nhanh chóng (không bổ nghĩa cho động từ thường)" },
+      { w: "rapidity", tag: "[ Danh từ ]", m: "sự nhanh chóng (sai từ loại)" },
+      { w: "rapider", tag: "[ Sai dạng so sánh ]", m: "tính từ 2 âm tiết dùng 'more rapid'" }
+    ],
+    why: "Động từ 'have risen' (đã tăng lên) là động từ thường chỉ hành động nên cần trạng từ 'rapidly' đứng sau để bổ nghĩa."
+  },
+  {
+    id: 69,
+    q: "The proposed tax reform was __________ (fierce) debated in parliament for several weeks.",
+    opts: ["fierce", "fiercely", "fierceness", "fiercer"],
+    ans: "fiercely",
+    banner: "Chuyên đề 8: Tính từ & Trạng từ — Chọn từ loại chính xác nhất.",
+    analysis: [
+      { w: "fierce", tag: "[ Tính từ ]", m: "dữ dội, gay gắt (không bổ nghĩa cho phân từ 'debated')" },
+      { w: "fiercely", tag: "[ Trạng từ ]", m: "một cách gay gắt (bổ nghĩa cho động từ 'debated')" },
+      { w: "fierceness", tag: "[ Danh từ ]", m: "sự dữ dội (sai từ loại)" },
+      { w: "fiercer", tag: "[ Tính từ so sánh hơn ]", m: "gay gắt hơn (sai từ loại)" }
+    ],
+    why: "Giữa trợ động từ 'was' và phân từ hai 'debated' (được tranh luận) cần một trạng từ để bổ nghĩa cho hành động tranh luận -> chọn 'fiercely'."
+  },
+  {
+    id: 70,
+    q: "Automation will __________ (inevitable) reshape the demand for manual labour across manufacturing sectors.",
+    opts: ["inevitable", "inevitability", "inevitably", "inevitableness"],
+    ans: "inevitably",
+    banner: "Chuyên đề 8: Tính từ & Trạng từ — Chọn từ loại chính xác nhất.",
+    analysis: [
+      { w: "inevitable", tag: "[ Tính từ ]", m: "không thể tránh khỏi (không đứng giữa 'will' và 'reshape')" },
+      { w: "inevitability", tag: "[ Danh từ ]", m: "tính tất yếu (sai từ loại)" },
+      { w: "inevitably", tag: "[ Trạng từ ]", m: "một cách tất yếu, chắc chắn (bổ nghĩa cho 'reshape')" },
+      { w: "inevitableness", tag: "[ Danh từ ]", m: "sự tất yếu (sai từ loại)" }
+    ],
+    why: "Trạng từ 'inevitably' đứng giữa trợ động từ 'will' và động từ chính 'reshape' để bổ nghĩa cho toàn bộ động từ."
+  },
+  {
+    id: 71,
+    q: "__________ (Conversely), regions that invested in vocational education experienced lower youth unemployment.",
+    opts: ["Converse", "Conversational", "Conversion", "Conversely"],
+    ans: "Conversely",
+    banner: "Chuyên đề 8: Tính từ & Trạng từ — Chọn từ loại chính xác nhất.",
+    analysis: [
+      { w: "Converse", tag: "[ Tính từ / Danh từ / Động từ ]", m: "ngược lại (không đứng đầu câu trước dấu phẩy)" },
+      { w: "Conversational", tag: "[ Tính từ ]", m: "thuộc về hội thoại (sai nghĩa và từ loại)" },
+      { w: "Conversion", tag: "[ Danh từ ]", m: "sự chuyển đổi (sai từ loại)" },
+      { w: "Conversely", tag: "[ Trạng từ liên kết ]", m: "Ngược lại, trái lại (đứng đầu câu trước dấu phẩy)" }
+    ],
+    why: "Vị trí đầu câu, ngăn cách với mệnh đề chính bằng dấu phẩy cần một trạng từ liên kết để nối ý tương phản -> chọn 'Conversely' (Ngược lại)."
+  },
+  {
+    id: 72,
+    q: "Some deep-sea organisms are __________ (extreme) well adapted to crushing pressures and total darkness.",
+    opts: ["extremely", "extreme", "extremity", "extremism"],
+    ans: "extremely",
+    banner: "Chuyên đề 8: Tính từ & Trạng từ — Chọn từ loại chính xác nhất.",
+    analysis: [
+      { w: "extremely", tag: "[ Trạng từ chỉ mức độ ]", m: "cực kỳ (bổ nghĩa cho trạng từ 'well' / tính từ 'well adapted')" },
+      { w: "extreme", tag: "[ Tính từ ]", m: "cực đoan, khắc nghiệt (sai từ loại)" },
+      { w: "extremity", tag: "[ Danh từ ]", m: "sự tột cùng (sai từ loại)" },
+      { w: "extremism", tag: "[ Danh từ ]", m: "chủ nghĩa cực đoan (sai nghĩa)" }
+    ],
+    why: "Cần một trạng từ chỉ mức độ đứng trước 'well adapted' (thích nghi tốt) để nhấn mạnh mức độ thích nghi cực kỳ cao -> chọn 'extremely'."
+  },
+  {
+    id: 73,
+    q: "Hydroelectric power is generally __________ (reliable) than wind power because water flow can be regulated.",
+    opts: ["reliabler", "more reliable", "most reliable", "as reliable"],
+    ans: "more reliable",
+    banner: "Chuyên đề 9: Các phép so sánh cơ bản & đặc biệt — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "reliabler", tag: "[ Sai quy tắc so sánh ]", m: "tính từ 3 âm tiết không thêm đuôi -er" },
+      { w: "more reliable", tag: "[ So sánh hơn tính từ dài ]", m: "đáng tin cậy hơn (đi với 'than')" },
+      { w: "most reliable", tag: "[ So sánh nhất ]", m: "đáng tin cậy nhất (không dùng với 'than')" },
+      { w: "as reliable", tag: "[ So sánh bằng ]", m: "đáng tin cậy bằng (cần 'as' chứ không phải 'than')" }
+    ],
+    why: "Phía sau có từ 'than' (hơn) và 'reliable' là tính từ dài (3 âm tiết) nên dạng so sánh hơn chuẩn là 'more reliable'."
+  },
+  {
+    id: 74,
+    q: "Preventive medicine is often just __________ (crucial) as emergency hospital treatment in extending life expectancy.",
+    opts: ["more crucial", "most crucial", "as crucial", "crucialer"],
+    ans: "as crucial",
+    banner: "Chuyên đề 9: Các phép so sánh cơ bản & đặc biệt — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "more crucial", tag: "[ So sánh hơn ]", m: "quan trọng hơn (không đi với 'as')" },
+      { w: "most crucial", tag: "[ So sánh nhất ]", m: "quan trọng nhất (sai cấu trúc)" },
+      { w: "as crucial", tag: "[ So sánh bằng ]", m: "quan trọng ngang bằng (cấu trúc: just as + adj + as)" },
+      { w: "crucialer", tag: "[ Sai quy tắc ]", m: "tính từ dài không thêm -er" }
+    ],
+    why: "Phía sau chỗ trống có từ 'as' nên đây là cấu trúc so sánh bằng: 'just as + tính từ + as' -> 'as crucial'."
+  },
+  {
+    id: 75,
+    q: "The __________ (dense) the urban population, the more efficient public transport networks become.",
+    opts: ["dense", "densest", "more denser", "denser"],
+    ans: "denser",
+    banner: "Chuyên đề 9: Các phép so sánh cơ bản & đặc biệt — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "dense", tag: "[ Tính từ gốc ]", m: "đông đúc (thiếu dạng so sánh hơn)" },
+      { w: "densest", tag: "[ So sánh nhất ]", m: "đông đúc nhất (sai cấu trúc so sánh kép)" },
+      { w: "more denser", tag: "[ Lỗi lặp so sánh ]", m: "không dùng cả 'more' và đuôi '-er'" },
+      { w: "denser", tag: "[ So sánh kép ]", m: "càng đông đúc hơn (The + so sánh hơn, the + so sánh hơn)" }
+    ],
+    why: "Cấu trúc so sánh kép (Càng... càng...): 'The + so sánh hơn + S + V, the + so sánh hơn + S + V'. Tính từ ngắn 'dense' chuyển thành 'denser'."
+  },
+  {
+    id: 76,
+    q: "Noise pollution near major airports is significantly __________ (bad) than in residential suburbs.",
+    opts: ["worse", "badder", "worst", "more worse"],
+    ans: "worse",
+    banner: "Chuyên đề 9: Các phép so sánh cơ bản & đặc biệt — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "worse", tag: "[ So sánh hơn bất quy tắc ]", m: "tệ hơn, nghiêm trọng hơn (dạng so sánh của 'bad')" },
+      { w: "badder", tag: "[ Sai quy tắc ]", m: "'bad' là tính từ bất quy tắc, không thêm -er" },
+      { w: "worst", tag: "[ So sánh nhất ]", m: "tệ nhất (không đi với 'than')" },
+      { w: "more worse", tag: "[ Lỗi lặp so sánh ]", m: "không thêm 'more' trước 'worse'" }
+    ],
+    why: "Tính từ 'bad' có dạng so sánh hơn bất quy tắc là 'worse', đứng sau trạng từ nhấn mạnh 'significantly' và trước 'than'."
+  },
+  {
+    id: 77,
+    q: "The biodiversity of tropical rainforests is far richer than __________ of temperate woodlands.",
+    opts: ["those", "that", "what", "which"],
+    ans: "that",
+    banner: "Chuyên đề 9: Các phép so sánh cơ bản & đặc biệt — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "those", tag: "[ Đại từ thay thế số nhiều ]", m: "những cái (sai vì 'The biodiversity' là danh từ không đếm được/số ít)" },
+      { w: "that", tag: "[ Đại từ thay thế số ít ]", m: "cái mà / đa dạng sinh học (thay cho 'The biodiversity')" },
+      { w: "what", tag: "[ Đại từ ]", m: "cái gì (không dùng để thay danh từ đã nêu trong phép so sánh)" },
+      { w: "which", tag: "[ Đại từ quan hệ ]", m: "cái mà (sai cấu trúc so sánh)" }
+    ],
+    why: "Để tránh lặp lại danh từ số ít/không đếm được 'The biodiversity' ở vế so sánh thứ hai ('...của rừng ôn đới'), ta dùng đại từ 'that' ('that of temperate woodlands')."
+  },
+  {
+    id: 78,
+    q: "Almost twice __________ (many) students enrolled in computer science courses this year compared with last decade.",
+    opts: ["more", "most", "as many", "as much"],
+    ans: "as many",
+    banner: "Chuyên đề 9: Các phép so sánh cơ bản & đặc biệt — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "more", tag: "[ Sai cấu trúc gấp bội ]", m: "so sánh gấp số lần dùng 'as...as', không dùng 'more'" },
+      { w: "most", tag: "[ So sánh nhất ]", m: "nhiều nhất (sai cấu trúc)" },
+      { w: "as many", tag: "[ So sánh gấp bội + N đếm được ]", m: "twice as many students: số sinh viên nhiều gấp đôi" },
+      { w: "as much", tag: "[ So sánh gấp bội + N không đếm được ]", m: "sai vì 'students' đếm được số nhiều" }
+    ],
+    why: "Cấu trúc so sánh gấp nhiều lần: 'Số lần (twice) + as + many/much + Danh từ + (as)'. Vì 'students' là danh từ đếm được số nhiều nên chọn 'as many'."
+  },
+  {
+    id: 79,
+    q: "Electric motors have far __________ (fewer / less) moving parts than internal combustion engines.",
+    opts: ["less", "fewest", "least", "fewer"],
+    ans: "fewer",
+    banner: "Chuyên đề 9: Các phép so sánh cơ bản & đặc biệt — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "less", tag: "[ So sánh hơn của 'little' ]", m: "ít hơn (chỉ dùng với danh từ không đếm được)" },
+      { w: "fewest", tag: "[ So sánh nhất ]", m: "ít nhất (không đi với 'than')" },
+      { w: "least", tag: "[ So sánh nhất ]", m: "ít nhất (không đếm được, không đi với 'than')" },
+      { w: "fewer", tag: "[ So sánh hơn của 'few' ]", m: "ít hơn (dùng với danh từ đếm được số nhiều 'moving parts')" }
+    ],
+    why: "Danh từ 'moving parts' (các bộ phận chuyển động) là danh từ đếm được số nhiều, kết hợp với 'than' nên phải dùng 'fewer'."
+  },
+  {
+    id: 80,
+    q: "Four times __________ (much) water is consumed by agriculture globally as by domestic households.",
+    opts: ["as much", "more", "as many", "most"],
+    ans: "as much",
+    banner: "Chuyên đề 9: Các phép so sánh cơ bản & đặc biệt — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "as much", tag: "[ So sánh gấp bội + N không đếm được ]", m: "Four times as much water: lượng nước gấp 4 lần" },
+      { w: "more", tag: "[ Sai cấu trúc ]", m: "phía sau có 'as' nên không dùng 'more'" },
+      { w: "as many", tag: "[ Dùng cho N đếm được ]", m: "sai vì 'water' là danh từ không đếm được" },
+      { w: "most", tag: "[ So sánh nhất ]", m: "nhiều nhất (sai cấu trúc)" }
+    ],
+    why: "Cấu trúc so sánh gấp bội: 'Four times + as + much + danh từ không đếm được (water) + ... + as'. Do đó chọn 'as much'."
+  },
+  {
+    id: 81,
+    q: "Quantum computers can solve certain calculations __________ (far / very) more quickly than classical supercomputers.",
+    opts: ["very", "far", "so", "too"],
+    ans: "far",
+    banner: "Chuyên đề 9: Các phép so sánh cơ bản & đặc biệt — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "very", tag: "[ Trạng từ mức độ ]", m: "rất (không đứng trước dạng so sánh hơn 'more quickly')" },
+      { w: "far", tag: "[ Trạng từ nhấn mạnh so sánh hơn ]", m: "hơn nhiều, vượt trội (far/much/a lot + so sánh hơn)" },
+      { w: "so", tag: "[ Trạng từ ]", m: "quá (không dùng trước 'more quickly')" },
+      { w: "too", tag: "[ Trạng từ ]", m: "quá mức (không dùng để nhấn mạnh so sánh hơn)" }
+    ],
+    why: "Để nhấn mạnh mức độ chênh lệch lớn trong cấu trúc so sánh hơn ('more quickly'), ta dùng các từ như 'far', 'much', 'a lot', tuyệt đối không dùng 'very'."
+  },
+  {
+    id: 82,
+    q: "Many coral reefs have suffered severe bleaching; __________, local fish populations have declined sharply.",
+    opts: ["because", "although", "therefore", "despite"],
+    ans: "therefore",
+    banner: "Chuyên đề 10: Liên từ & Câu điều kiện — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "because", tag: "[ Liên từ chỉ nguyên nhân ]", m: "bởi vì (không đứng giữa dấu chấm phẩy và dấu phẩy)" },
+      { w: "although", tag: "[ Liên từ nhượng bộ ]", m: "mặc dù (sai cả nghĩa và dấu câu)" },
+      { w: "therefore", tag: "[ Trạng từ liên kết chỉ kết quả ]", m: "do đó, vì vậy (; therefore,)" },
+      { w: "despite", tag: "[ Giới từ nhượng bộ ]", m: "mặc dù (cộng cụm danh từ/V-ing)" }
+    ],
+    why: "Vế trước nêu nguyên nhân (san hô bị tẩy trắng nghiêm trọng), vế sau nêu kết quả (quần thể cá giảm mạnh); đứng giữa dấu ';' và dấu ',' nên dùng trạng từ liên kết 'therefore'."
+  },
+  {
+    id: 83,
+    q: "Several flights were cancelled __________ dense fog reducing visibility below safe limits.",
+    opts: ["because", "although", "so", "due to"],
+    ans: "due to",
+    banner: "Chuyên đề 10: Liên từ & Câu điều kiện — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "because", tag: "[ Liên từ + Mệnh đề ]", m: "bởi vì (sau 'because' phải có động từ chia thì)" },
+      { w: "although", tag: "[ Liên từ nhượng bộ ]", m: "mặc dù (sai nghĩa)" },
+      { w: "so", tag: "[ Liên từ kết quả ]", m: "vì vậy (sai quan hệ nhân quả)" },
+      { w: "due to", tag: "[ Giới từ kép + Cụm danh từ/V-ing ]", m: "do, bởi vì (due to dense fog reducing...)" }
+    ],
+    why: "Phía sau chỗ trống là một cụm danh từ kèm phân từ ('dense fog reducing visibility...' - sương mù dày đặc làm giảm tầm nhìn), không phải mệnh đề chia thì, nên dùng giới từ 'due to'."
+  },
+  {
+    id: 84,
+    q: "__________ electric vehicles produce zero tailpipe emissions, electricity generation may still rely on fossil fuels.",
+    opts: ["Although", "Despite", "Because", "Therefore"],
+    ans: "Although",
+    banner: "Chuyên đề 10: Liên từ & Câu điều kiện — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "Although", tag: "[ Liên từ nhượng bộ + Mệnh đề ]", m: "Mặc dù (nối 2 mệnh đề có ý tương phản)" },
+      { w: "Despite", tag: "[ Giới từ nhượng bộ ]", m: "Mặc dù (không đi với mệnh đề S + V)" },
+      { w: "Because", tag: "[ Liên từ nguyên nhân ]", m: "Bởi vì (sai logic hai vế đối lập)" },
+      { w: "Therefore", tag: "[ Trạng từ kết quả ]", m: "Do đó (sai nghĩa và cấu trúc)" }
+    ],
+    why: "Hai vế mang ý nghĩa nhượng bộ/tương phản (xe điện không phát thải ống xả <-> việc sản xuất điện vẫn có thể phụ thuộc nhiên liệu hóa thạch) và theo sau là mệnh đề đầy đủ nên chọn 'Although'."
+  },
+  {
+    id: 85,
+    q: "__________ significant investment in road expansion, traffic congestion in the capital remains severe.",
+    opts: ["Although", "Despite", "Because", "Since"],
+    ans: "Despite",
+    banner: "Chuyên đề 10: Liên từ & Câu điều kiện — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "Although", tag: "[ Liên từ + Mệnh đề ]", m: "Mặc dù (sau chỗ trống chỉ là cụm danh từ)" },
+      { w: "Despite", tag: "[ Giới từ nhượng bộ + Cụm danh từ ]", m: "Mặc dù (Despite significant investment...)" },
+      { w: "Because", tag: "[ Liên từ nguyên nhân ]", m: "Bởi vì (sai nghĩa và cấu trúc)" },
+      { w: "Since", tag: "[ Liên từ ]", m: "Bởi vì / Kể từ khi (sai nghĩa)" }
+    ],
+    why: "Cụm từ 'significant investment in road expansion' là một cụm danh từ (không có động từ chính), diễn đạt ý tương phản với vế sau nên dùng giới từ 'Despite'."
+  },
+  {
+    id: 86,
+    q: "Wildlife overpasses are constructed across highways __________ animals can cross busy roads safely.",
+    opts: ["in order to", "so as to", "so that", "despite"],
+    ans: "so that",
+    banner: "Chuyên đề 10: Liên từ & Câu điều kiện — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "in order to", tag: "[ Cụm giới từ + V nguyên thể ]", m: "để (không đi với mệnh đề 'animals can cross')" },
+      { w: "so as to", tag: "[ Cụm giới từ + V nguyên thể ]", m: "để (không đi với mệnh đề)" },
+      { w: "so that", tag: "[ Liên từ chỉ mục đích + Mệnh đề ]", m: "để mà (so that + S + can/could + V)" },
+      { w: "despite", tag: "[ Giới từ nhượng bộ ]", m: "mặc dù (sai nghĩa)" }
+    ],
+    why: "Phía sau chỗ trống là một mệnh đề chỉ mục đích có chủ ngữ và động từ khuyết thiếu ('animals can cross busy roads safely'), nên dùng liên từ 'so that'."
+  },
+  {
+    id: 87,
+    q: "Architects incorporate large south-facing windows __________ maximise natural daylight inside buildings.",
+    opts: ["so that", "in case", "although", "in order to"],
+    ans: "in order to",
+    banner: "Chuyên đề 10: Liên từ & Câu điều kiện — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "so that", tag: "[ Liên từ + Mệnh đề ]", m: "để mà (phía sau là động từ nguyên thể 'maximise')" },
+      { w: "in case", tag: "[ Liên từ phòng ngừa ]", m: "phòng khi (đi với mệnh đề)" },
+      { w: "although", tag: "[ Liên từ nhượng bộ ]", m: "mặc dù (sai nghĩa)" },
+      { w: "in order to", tag: "[ Cụm từ chỉ mục đích + V nguyên thể ]", m: "để (in order to maximise)" }
+    ],
+    why: "Ngay sau chỗ trống là động từ nguyên thể 'maximise' (tối đa hóa) diễn đạt mục đích của hành động trước đó -> dùng 'in order to + V'."
+  },
+  {
+    id: 88,
+    q: "Had early warnings __________ (be) heeded, the financial crisis might have been averted.",
+    opts: ["been", "be", "being", "was"],
+    ans: "been",
+    banner: "Chuyên đề 10: Liên từ & Câu điều kiện — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "been", tag: "[ Đảo ngữ câu điều kiện loại 3 ]", m: "Had + S + (been) + V3/ed" },
+      { w: "be", tag: "[ V nguyên thể ]", m: "sai cấu trúc quá khứ hoàn thành bị động" },
+      { w: "being", tag: "[ V-ing ]", m: "sai cấu trúc" },
+      { w: "was", tag: "[ Quá khứ đơn ]", m: "không đi sau trợ động từ 'Had'" }
+    ],
+    why: "Đây là đảo ngữ của câu điều kiện loại 3 ở thể bị động: 'Had + S + been + V3/ed (heeded), S + might/would + have + V3/ed' (Nếu những cảnh báo sớm được lưu tâm, cuộc khủng hoảng tài chính đã có thể được ngăn chặn)."
+  },
+  {
+    id: 89,
+    q: "If renewable infrastructure __________ (be) built twenty years earlier, our dependence on coal would be much lower today.",
+    opts: ["were", "had been", "was", "has been"],
+    ans: "had been",
+    banner: "Chuyên đề 10: Liên từ & Câu điều kiện — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "were", tag: "[ Câu ĐK loại 2 ]", m: "sai vì mệnh đề If có mốc quá khứ 'twenty years earlier'" },
+      { w: "had been", tag: "[ Câu ĐK hỗn hợp 3-2 ]", m: "giả thiết trái quá khứ ('had been built'), kết quả ở hiện tại ('would be... today')" },
+      { w: "was", tag: "[ Quá khứ đơn ]", m: "sai cấu trúc điều kiện" },
+      { w: "has been", tag: "[ Hiện tại hoàn thành ]", m: "không dùng trong mệnh đề If loại 3" }
+    ],
+    why: "Câu điều kiện hỗn hợp (Mixed Conditional 3-2): Giả định trái với quá khứ ('twenty years earlier' -> dùng Quá khứ hoàn thành bị động 'had been built') dẫn đến kết quả trái với hiện tại ('would be much lower today')."
+  },
+  {
+    id: 90,
+    q: "Should water scarcity __________ (intensify) in agricultural regions, food prices will inevitably surge.",
+    opts: ["intensifies", "intensified", "intensify", "intensifying"],
+    ans: "intensify",
+    banner: "Chuyên đề 10: Liên từ & Câu điều kiện — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "intensifies", tag: "[ V-s/es ]", m: "sai vì sau 'Should' động từ luôn ở dạng nguyên thể" },
+      { w: "intensified", tag: "[ V-ed ]", m: "sai dạng động từ" },
+      { w: "intensify", tag: "[ Đảo ngữ câu điều kiện loại 1 ]", m: "Should + S + V(nguyên thể), S + will + V" },
+      { w: "intensifying", tag: "[ V-ing ]", m: "sai cấu trúc" }
+    ],
+    why: "Đây là dạng đảo ngữ của câu điều kiện loại 1: 'Should + S + V(nguyên thể), S + will + V'. Vì đã đảo 'Should' lên đầu câu nên động từ 'intensify' giữ nguyên thể không chia."
+  },
+  {
+    id: 91,
+    q: "Neither the complexity of the tax code nor the high compliance costs __________ (deter) foreign investors so far.",
+    opts: ["has deterred", "deter", "deterred", "have deterred"],
+    ans: "have deterred",
+    banner: "Chuyên đề 11: Tổng hợp ngữ pháp nâng cao IELTS Academic — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "has deterred", tag: "[ Hiện tại hoàn thành số ít ]", m: "sai vì chủ ngữ gần động từ là số nhiều" },
+      { w: "deter", tag: "[ Hiện tại đơn ]", m: "sai dấu hiệu 'so far'" },
+      { w: "deterred", tag: "[ Quá khứ đơn ]", m: "sai dấu hiệu 'so far'" },
+      { w: "have deterred", tag: "[ Hiện tại hoàn thành số nhiều ]", m: "chia theo 'the high compliance costs' + 'so far'" }
+    ],
+    why: "Kết hợp 2 quy tắc: (1) 'Neither S1 nor S2' chia động từ theo S2 gần nhất ('the high compliance costs' - số nhiều); (2) trạng từ 'so far' (cho đến nay) dùng thì Hiện tại hoàn thành -> 'have deterred'."
+  },
+  {
+    id: 92,
+    q: "The archipelago, __________ consists of over seven thousand islands, is highly vulnerable to typhoons.",
+    opts: ["which", "that", "where", "who"],
+    ans: "which",
+    banner: "Chuyên đề 11: Tổng hợp ngữ pháp nâng cao IELTS Academic — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "which", tag: "[ Đại từ quan hệ không xác định ]", m: "cái mà (dùng sau dấu phẩy, thay cho 'The archipelago')" },
+      { w: "that", tag: "[ Cấm dùng sau dấu phẩy ]", m: "không bao giờ dùng 'that' trong mệnh đề quan hệ không xác định" },
+      { w: "where", tag: "[ Trạng từ nơi chốn ]", m: "nơi mà (phía sau là động từ 'consists' nên không dùng where)" },
+      { w: "who", tag: "[ Đại từ chỉ người ]", m: "người mà (sai đối tượng)" }
+    ],
+    why: "Mệnh đề quan hệ có dấu phẩy (mệnh đề không xác định) bổ nghĩa cho danh từ chỉ vật 'The archipelago' (quần đảo) và làm chủ ngữ cho 'consists', nên bắt buộc dùng 'which' (không được dùng 'that')."
+  },
+  {
+    id: 93,
+    q: "By the time rescue teams arrived, several coastal villages __________ (cut) off by floodwaters.",
+    opts: ["were cut", "had been cut", "have been cut", "cut"],
+    ans: "had been cut",
+    banner: "Chuyên đề 11: Tổng hợp ngữ pháp nâng cao IELTS Academic — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "were cut", tag: "[ Bị động quá khứ đơn ]", m: "chưa nhấn mạnh tính chất xảy ra trước mốc quá khứ" },
+      { w: "had been cut", tag: "[ Bị động quá khứ hoàn thành ]", m: "đã bị cô lập (xảy ra trước 'By the time... arrived')" },
+      { w: "have been cut", tag: "[ Bị động hiện tại hoàn thành ]", m: "sai mốc thời gian quá khứ" },
+      { w: "cut", tag: "[ Chủ động ]", m: "sai nghĩa bị động ('by floodwaters')" }
+    ],
+    why: "Cấu trúc 'By the time + S + V(quá khứ đơn), S + had + V3/ed'. Hành động các ngôi làng bị nước lũ cô lập xảy ra trước khi đội cứu hộ tới và mang nghĩa bị động -> 'had been cut'."
+  },
+  {
+    id: 94,
+    q: "__________ (Owing to / Because) its high thermal efficiency, copper is widely used in heat exchangers.",
+    opts: ["Because", "Although", "Owing to", "So that"],
+    ans: "Owing to",
+    banner: "Chuyên đề 11: Tổng hợp ngữ pháp nâng cao IELTS Academic — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "Because", tag: "[ Liên từ + Mệnh đề ]", m: "Bởi vì (sau chỗ trống là cụm danh từ 'its high thermal efficiency')" },
+      { w: "Although", tag: "[ Liên từ nhượng bộ ]", m: "Mặc dù (sai cả nghĩa và cấu trúc)" },
+      { w: "Owing to", tag: "[ Giới từ kép chỉ nguyên nhân + Cụm N ]", m: "Nhờ vào, do (tương đương 'Because of')" },
+      { w: "So that", tag: "[ Liên từ mục đích ]", m: "Để mà (sai cấu trúc)" }
+    ],
+    why: "Phía sau chỗ trống là cụm danh từ 'its high thermal efficiency' (hiệu suất nhiệt cao của nó), diễn đạt nguyên nhân cho vế sau nên dùng giới từ 'Owing to'."
+  },
+  {
+    id: 95,
+    q: "Had urban planners __________ (anticipate) the rapid rise in car ownership, wider roads would have been built.",
+    opts: ["anticipate", "anticipating", "were anticipating", "anticipated"],
+    ans: "anticipated",
+    banner: "Chuyên đề 11: Tổng hợp ngữ pháp nâng cao IELTS Academic — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "anticipate", tag: "[ V nguyên thể ]", m: "sai cấu trúc đảo ngữ điều kiện loại 3" },
+      { w: "anticipating", tag: "[ V-ing ]", m: "sai cấu trúc" },
+      { w: "were anticipating", tag: "[ Quá khứ tiếp diễn ]", m: "sai cấu trúc" },
+      { w: "anticipated", tag: "[ Phân từ 2 - Đảo ngữ ĐK loại 3 ]", m: "Had + S + V3/ed (anticipated)" }
+    ],
+    why: "Cấu trúc đảo ngữ câu điều kiện loại 3: 'Had + S (urban planners) + V3/ed (anticipated), S + would have been built'."
+  },
+  {
+    id: 96,
+    q: "The number of electric charging stations __________ (triple) across the country over the past three years.",
+    opts: ["has tripled", "have tripled", "tripled", "is tripling"],
+    ans: "has tripled",
+    banner: "Chuyên đề 11: Tổng hợp ngữ pháp nâng cao IELTS Academic — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "has tripled", tag: "[ Hiện tại hoàn thành số ít ]", m: "đã tăng gấp ba (chia theo 'The number of' + 'over the past three years')" },
+      { w: "have tripled", tag: "[ Hiện tại hoàn thành số nhiều ]", m: "sai vì 'The number of + N' luôn chia động từ số ít" },
+      { w: "tripled", tag: "[ Quá khứ đơn ]", m: "sai dấu hiệu 'over the past three years'" },
+      { w: "is tripling", tag: "[ Hiện tại tiếp diễn ]", m: "sai dấu hiệu hoàn thành" }
+    ],
+    why: "Cấu trúc 'The number of + Danh từ số nhiều' (số lượng các trạm sạc điện) luôn chia động từ số ít; kết hợp cụm 'over the past three years' (trong suốt 3 năm qua) dùng Hiện tại hoàn thành -> 'has tripled'."
+  },
+  {
+    id: 97,
+    q: "The __________ (more) automated factories become, the higher the demand for skilled software engineers.",
+    opts: ["most", "more", "much", "many"],
+    ans: "more",
+    banner: "Chuyên đề 11: Tổng hợp ngữ pháp nâng cao IELTS Academic — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "most", tag: "[ So sánh nhất ]", m: "nhất (sai cấu trúc so sánh kép)" },
+      { w: "more", tag: "[ So sánh kép tính từ dài ]", m: "The more automated...: Các nhà máy càng trở nên tự động hóa hơn..." },
+      { w: "much", tag: "[ Lượng từ ]", m: "nhiều (sai cấu trúc so sánh)" },
+      { w: "many", tag: "[ Lượng từ ]", m: "nhiều (sai cấu trúc so sánh)" }
+    ],
+    why: "Cấu trúc so sánh kép (Càng... càng...): 'The + more + tính từ dài (automated) + S + V, the + so sánh hơn (higher)...' -> chọn 'more'."
+  },
+  {
+    id: 98,
+    q: "__________ (Whereas / Nevertheless) solar energy peaks at midday, electricity demand often peaks in the evening.",
+    opts: ["Nevertheless", "Because", "Whereas", "Therefore"],
+    ans: "Whereas",
+    banner: "Chuyên đề 11: Tổng hợp ngữ pháp nâng cao IELTS Academic — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "Nevertheless", tag: "[ Trạng từ liên kết ]", m: "Tuy nhiên (đứng trước dấu phẩy, không nối trực tiếp 2 mệnh đề)" },
+      { w: "Because", tag: "[ Liên từ nguyên nhân ]", m: "Bởi vì (sai logic đối chiếu)" },
+      { w: "Whereas", tag: "[ Liên từ chỉ sự tương phản/đối chiếu ]", m: "Trong khi mà (so sánh sự khác biệt giữa 2 vế)" },
+      { w: "Therefore", tag: "[ Trạng từ kết quả ]", m: "Do đó (sai nghĩa và cấu trúc)" }
+    ],
+    why: "Liên từ 'Whereas' (trong khi mà) đứng đầu câu để nối hai mệnh đề mang ý nghĩa đối chiếu trực tiếp hai hiện tượng trái ngược nhau (năng lượng mặt trời đạt đỉnh buổi trưa <-> nhu cầu điện đạt đỉnh buổi tối)."
+  },
+  {
+    id: 99,
+    q: "If antibiotic resistance __________ (not / address) globally, routine surgeries could become life-threatening again.",
+    opts: ["is not addressed", "had not been addressed", "will not be addressed", "were not addressed"],
+    ans: "were not addressed",
+    banner: "Chuyên đề 11: Tổng hợp ngữ pháp nâng cao IELTS Academic — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "is not addressed", tag: "[ Câu ĐK loại 1 ]", m: "không khớp với mệnh đề chính dùng 'could become' (loại 2)" },
+      { w: "had not been addressed", tag: "[ Câu ĐK loại 3 ]", m: "không khớp với 'could become'" },
+      { w: "will not be addressed", tag: "[ Tương lai đơn ]", m: "không dùng 'will' trong mệnh đề If" },
+      { w: "were not addressed", tag: "[ Câu ĐK loại 2 bị động ]", m: "If + S + were not + V3/ed, S + could + V" }
+    ],
+    why: "Mệnh đề chính dùng 'could become' (dấu hiệu câu điều kiện loại 2 giả định điều không có thật hoặc ít khả năng ở hiện tại/tương lai) và chủ ngữ chịu tác động bị động nên mệnh đề If chia 'were not addressed'."
+  },
+  {
+    id: 100,
+    q: "Valuable __________ (equip / equipment) donated by international agencies has transformed rural hospital care.",
+    opts: ["equipment", "equipments", "equip", "equipped"],
+    ans: "equipment",
+    banner: "Chuyên đề 11: Tổng hợp ngữ pháp nâng cao IELTS Academic — Chọn phương án đúng nhất.",
+    analysis: [
+      { w: "equipment", tag: "[ Danh từ không đếm được ]", m: "trang thiết bị (đi với động từ số ít 'has transformed')" },
+      { w: "equipments", tag: "[ Sai ngữ pháp ]", m: "'equipment' là danh từ không đếm được nên không bao giờ thêm 's'" },
+      { w: "equip", tag: "[ Động từ ]", m: "trang bị (sau tính từ 'Valuable' cần danh từ)" },
+      { w: "equipped", tag: "[ Tính từ / V-ed ]", m: "được trang bị (sai từ loại)" }
+    ],
+    why: "Sau tính từ 'Valuable' (quý giá) cần một danh từ làm chủ ngữ; 'equipment' (trang thiết bị) là danh từ không đếm được nên không có dạng số nhiều 'equipments' và đi với động từ số ít 'has transformed'."
+  }
+];
+
+function shuffleArray(array) {
+  const arr = [...array];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+let score = 0;
+let answeredCount = 0;
+
+// Web Audio API Synthesizer
+const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+let audioCtx = null;
+
+function initAudio() {
+  if (!audioCtx) {
+    audioCtx = new AudioContextClass();
+  }
+  if (audioCtx.state === 'suspended') {
+    audioCtx.resume();
+  }
+}
+
+function playDingSound() {
+  initAudio();
+  const now = audioCtx.currentTime;
+  const osc1 = audioCtx.createOscillator();
+  const osc2 = audioCtx.createOscillator();
+  const gain = audioCtx.createGain();
+
+  osc1.type = 'sine';
+  osc2.type = 'triangle';
+
+  osc1.frequency.setValueAtTime(880, now);
+  osc1.frequency.setValueAtTime(1318.51, now + 0.12);
+
+  osc2.frequency.setValueAtTime(1760, now);
+  osc2.frequency.setValueAtTime(2637.02, now + 0.12);
+
+  gain.gain.setValueAtTime(0.001, now);
+  gain.gain.exponentialRampToValueAtTime(0.3, now + 0.02);
+  gain.gain.exponentialRampToValueAtTime(0.001, now + 0.65);
+
+  osc1.connect(gain);
+  osc2.connect(gain);
+  gain.connect(audioCtx.destination);
+
+  osc1.start(now);
+  osc2.start(now);
+  osc1.stop(now + 0.65);
+  osc2.stop(now + 0.65);
+}
+
+function playWrongSound() {
+  initAudio();
+  const now = audioCtx.currentTime;
+  // "Téo teo tèo" descending comical notes
+  const notes = [
+    { freq: 392.00, start: 0.0, dur: 0.18 },   // G4
+    { freq: 349.23, start: 0.20, dur: 0.18 },  // F4
+    { freq: 293.66, start: 0.40, dur: 0.45 }   // D4
+  ];
+
+  notes.forEach((n, idx) => {
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.type = 'sawtooth';
+    osc.frequency.setValueAtTime(n.freq, now + n.start);
+    if (idx === 2) {
+      osc.frequency.linearRampToValueAtTime(255, now + n.start + n.dur);
+    }
+
+    gain.gain.setValueAtTime(0.001, now + n.start);
+    gain.gain.exponentialRampToValueAtTime(0.18, now + n.start + 0.02);
+    gain.gain.exponentialRampToValueAtTime(0.001, now + n.start + n.dur);
+
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+
+    osc.start(now + n.start);
+    osc.stop(now + n.start + n.dur);
+  });
+}
+
+// Confetti Animation
+const canvas = document.getElementById('confetti-canvas');
+const ctx = canvas.getContext('2d');
+let confettiParticles = [];
+
+function resizeCanvas() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+window.addEventListener('resize', resizeCanvas);
+resizeCanvas();
+
+function launchConfetti() {
+  const colors = ['#00D26A', '#FDCB6E', '#8854C0', '#FF4757', '#00C9A7', '#38BDF8'];
+  for (let i = 0; i < 65; i++) {
+    confettiParticles.push({
+      x: Math.random() * canvas.width,
+      y: canvas.height * 0.45 + (Math.random() * 100 - 50),
+      vx: (Math.random() - 0.5) * 14,
+      vy: (Math.random() - 1.2) * 14,
+      size: Math.random() * 8 + 5,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      rotation: Math.random() * 360,
+      vRot: (Math.random() - 0.5) * 12,
+      alpha: 1
+    });
+  }
+  if (confettiParticles.length <= 65) {
+    requestAnimationFrame(updateConfetti);
+  }
+}
+
+function updateConfetti() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  confettiParticles.forEach((p, idx) => {
+    p.x += p.vx;
+    p.y += p.vy;
+    p.vy += 0.42;
+    p.rotation += p.vRot;
+    p.alpha -= 0.014;
+
+    ctx.save();
+    ctx.globalAlpha = Math.max(0, p.alpha);
+    ctx.translate(p.x, p.y);
+    ctx.rotate((p.rotation * Math.PI) / 180);
+    ctx.fillStyle = p.color;
+    ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+    ctx.restore();
+  });
+
+  confettiParticles = confettiParticles.filter(p => p.alpha > 0);
+  if (confettiParticles.length > 0) {
+    requestAnimationFrame(updateConfetti);
+  }
+}
+
+function renderQuiz() {
+  const root = document.getElementById('quiz-root');
+  const letters = ['A', 'B', 'C', 'D'];
+
+  SECTIONS.forEach(sec => {
+    const secHeader = document.createElement('div');
+    secHeader.className = 'section-banner';
+    secHeader.textContent = sec.title;
+    root.appendChild(secHeader);
+
+    const secQuestions = QUESTIONS.filter(q => q.id >= sec.start && q.id <= sec.end);
+    secQuestions.forEach(qObj => {
+      const shuffledOpts = shuffleArray(qObj.opts);
+
+      const card = document.createElement('div');
+      card.className = 'question-card';
+      card.id = `q-card-${qObj.id}`;
+
+      const stripHtml = shuffledOpts
+        .map(opt => `<span>${opt}</span>`)
+        .join('<span class="strip-divider">|</span>');
+
+      const buttonsHtml = shuffledOpts
+        .map((opt, idx) => `
+          <button class="option-btn" data-val="${opt.replace(/"/g, '&quot;')}" onclick="handleAnswer(${qObj.id}, this)">
+            <span class="opt-letter">${letters[idx]}</span>
+            <span>${opt}</span>
+          </button>
+        `)
+        .join('');
+
+      const analysisHtml = qObj.analysis
+        .map(item => `
+          <li>• <span class="exp-word">${item.w}</span> <span class="exp-tag">${item.tag}</span>: <span class="exp-meaning">${item.m}</span></li>
+        `)
+        .join('');
+
+      card.innerHTML = `
+        <div class="question-header">
+          <span class="q-badge">🌟 CÂU ${qObj.id}</span>
+        </div>
+        <div class="question-text">Câu ${qObj.id}. ${qObj.q}</div>
+        <div class="options-preview-strip">${stripHtml}</div>
+        <div class="options-grid" id="grid-${qObj.id}">
+          ${buttonsHtml}
+        </div>
+        <div class="explanation-box" id="exp-${qObj.id}">
+          <div class="exp-banner">📌 ${qObj.banner}</div>
+          <div class="exp-section-title">1. Phân tích 4 đáp án:</div>
+          <ul class="exp-list">${analysisHtml}</ul>
+          <div class="exp-section-title">2. Tại sao chọn <span class="exp-word">${qObj.ans}</span>?</div>
+          <div class="exp-why">${qObj.why}</div>
+        </div>
+      `;
+
+      root.appendChild(card);
+    });
+  });
+}
+
+function handleAnswer(qId, btnElement) {
+  const grid = document.getElementById(`grid-${qId}`);
+  const buttons = grid.querySelectorAll('.option-btn');
+  if (buttons[0].disabled) return;
+
+  const qObj = QUESTIONS.find(item => item.id === qId);
+  const chosenVal = btnElement.getAttribute('data-val');
+  const isCorrect = chosenVal === qObj.ans;
+
+  answeredCount++;
+
+  buttons.forEach(btn => {
+    btn.disabled = true;
+    const val = btn.getAttribute('data-val');
+    if (val === qObj.ans) {
+      btn.classList.add('correct');
+    }
+  });
+
+  if (isCorrect) {
+    score++;
+    document.getElementById('live-score').textContent = score;
+    playDingSound();
+    launchConfetti();
+  } else {
+    btnElement.classList.add('wrong');
+    playWrongSound();
+  }
+
+  const expBox = document.getElementById(`exp-${qId}`);
+  expBox.style.display = 'block';
+}
+
+function showSummary() {
+  document.getElementById('final-score-text').textContent = `${score} / 100 điểm`;
+  let praise = "";
+  if (score >= 90) {
+    praise = "Xuất sắc tuyệt vời! Con đã nắm rất chắc 11 chuyên đề ngữ pháp Pre IE. Hãy tiếp tục phát huy và ghi chép đầy đủ từ vựng mới nhé! 🌟🏆";
+  } else if (score >= 75) {
+    praise = "Làm tốt lắm! Con đã hoàn thành bài kiểm tra với kết quả rất ấn tượng. Đừng quên xem lại kỹ phần giải thích ở những câu còn nhầm lẫn nhé! 👏✨";
+  } else if (score >= 50) {
+    praise = "Cố gắng rất đáng khen! Con đã nắm được các kiến thức nền tảng. Hãy đọc kỹ từng khung giải thích màu vàng và chép cấu trúc vào vở để bứt phá điểm số nhé! 💪📖";
+  } else {
+    praise = "Không sao cả, mỗi lần sai là một lần học thêm kiến thức mới! Con hãy kéo lại từng câu, đọc thật kỹ giải thích và ghi chép vào vở cùng Ms Lê Hằng English nhé! 💖🚀";
+  }
+  document.getElementById('final-praise-text').textContent = praise;
+  document.getElementById('summary-modal').style.display = 'flex';
+  if (score >= 50) launchConfetti();
+}
+
+function closeSummary() {
+  document.getElementById('summary-modal').style.display = 'none';
+}
+
+renderQuiz();
+</script>
+</body>
+</html>
